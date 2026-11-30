@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-10",
+  "language": "et",
+  "title": "KASPAR JA KIKI KELGUTAVAD",
+  "generatedAt": "2026-11-30T03:01:46.800Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "KOER KASPAR",
+      "type": "dog",
+      "description": "Väike valge koer pruunide kõrvade ja pruuni sabaga, kandmas rohelist kootud mütsi ja kollast salli, suured säravad mustad silmad ja sõbralik rõõmus näoilme. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "KASS KIKI",
+      "type": "cat",
+      "description": "Väike oranž kass valge kõhualusega, kandmas punast kootud mütsi ja sinist salli, kohev saba ja rõõmsameelne ilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumise mäe tipp",
+      "description": "Top of a gentle snowy hill covered in soft white snow under a bright winter sky. In the background are green pine trees lightly dusted with snow. Clean, peaceful winter landscape, bright daylight. Cute cartoon style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Lumise mäe allosa",
+      "description": "Bottom of the snowy hill with deep soft snowdrifts, surrounded by snowy evergreen pine trees under a clear winter sky. Clean, cheerful outdoor winter setting. Cute cartoon style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "KASPAR JA KIKI ON MÄEL.",
+      "scene": "Kaspar the small white dog with green hat and yellow scarf, and Kiki the small orange cat with red hat and blue scarf, are standing together on top of a gentle snowy hill, looking down happily. Sunlight shines brightly on the soft snow. Background shows snowy pine trees.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "KASPARIL ON SUUR PUNANE KELK.",
+      "scene": "Kaspar the small white dog stands on the snowy hill next to a shiny bright red wooden sled with wooden runners. He is holding the pull rope of the red sled proudly. Kiki the cat stands beside him, clapping her paws in excitement.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "KIKI ISTUB KELGU PEALE.",
+      "scene": "Kiki the small orange cat sits at the front of the red wooden sled on top of the snowy hill. She holds onto the edges of the sled with her paws, looking forward excitedly. Kaspar stands behind the sled.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "KASPAR ISTUB KIKI TAHA.",
+      "scene": "Kaspar the small white dog sits on the red wooden sled directly behind Kiki the cat. Kaspar holds the rope over Kiki's shoulders. Both animals sit together on the red sled at the top of the snowy slope, ready to ride.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "KELK SÕIDAB MÄEST ALLA.",
+      "scene": "The red wooden sled carrying Kaspar the dog and Kiki the cat slides dynamically down the snowy slope. Both animals have big wide smiles and joyful expressions as the sled glides smoothy on the white snow.",
+      "image": "page5.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 6,
+      "text": "VALGE LUMI LENDAB ÜLES.",
+      "scene": "The red wooden sled speeds down the snowy hill, spraying a cloud of fluffy white snow up into the air behind it. Kiki raises her paws happily, and Kaspar laughs cheerfully as they speed along.",
+      "image": "page6.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 7,
+      "text": "KELK PEATUB PEHMES LUMES.",
+      "scene": "At the bottom of the snowy hill, the red wooden sled comes to a gentle stop inside a soft, fluffy snowdrift. Kaspar and Kiki are sitting safely on the sled, surrounded by powdery white snow, looking amazed and happy.",
+      "image": "page7.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 8,
+      "text": "KASPAR JA KIKI NAERAVAD.",
+      "scene": "Kaspar the dog and Kiki the cat sit in the soft snow next to their red sled at the bottom of the hill. They are high-fiving their paws and laughing joyfully together.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 9,
+      "text": "KELGUTAMINE ON NII LÕBUS.",
+      "scene": "Kaspar happily pulls the red wooden sled by its rope back toward the top of the hill, while Kiki walks beside him, pointing excitedly back up the snowy slope to go again. Bright winter scenery around them.",
+      "image": "page9.png",
+      "location_id": "loc2"
+    }
+  ]
+}
