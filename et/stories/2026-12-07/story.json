@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-07",
+  "language": "et",
+  "title": "PEETER JA LIISA EHITAVAD LUMELATERNA",
+  "generatedAt": "2026-11-30T02:34:41.266Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "PEETER",
+      "type": "human",
+      "description": "Väike inimene, 5-aastane poiss Peeter. Talle on seljas sinine talvejope, kollane kootud müts ja kollased kindad. Sõbralik ja rõõmsameelne näoilme, lühikesed pruunid juuksed. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "LIISA",
+      "type": "human",
+      "description": "Väike inimene, 6-aastane tüdruk Liisa. Talle on seljas punane talvejope, valge tutimüts ja punased kindad. Naerusuine, pikkade heledate patsidega. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumisus aed",
+      "description": "A cozy snowy garden in the evening with soft twilight lighting. Fresh deep white snow covers the ground. In the background stands a cozy wooden house with warm yellow lights in the windows. A simple wooden fence is on the left, and two tall evergreen pine trees covered in snow are on the right. Warm and peaceful winter atmosphere, bright colorful cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "PEETER JA LIISA MÄNGIVAD AIAS.",
+      "scene": "Peeter and Liisa are standing in a snowy garden at winter twilight, smiling happily. Peeter is wearing a blue winter jacket, yellow hat, and yellow gloves. Liisa is wearing a red winter jacket and a white beanie with pigtails. Deep soft white snow covers the ground. In the background is a cozy wooden house with warm glowing windows and snow-covered pine trees.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "AIAS ON PEHME VALGE LUMI.",
+      "scene": "Liisa is kneeling down in the soft white snow, touching it gently with her red mitten and smiling. Peeter stands beside her, pointing excitedly at the fresh powdery snow. The background shows the same cozy wooden house with lit windows and snow-covered trees.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "LAPSED TEEVAD SUURI LUMEPALLE.",
+      "scene": "Peeter and Liisa are kneeling together in the snow, busy making round snowballs. Peeter holds a nicely shaped round snowball in his gloved hands, while Liisa rolls another snowball on the snowy ground. Both look enthusiastic and happy.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "NAD LADUVAD LUMEPALLID KUHJASSE.",
+      "scene": "Peeter and Liisa are carefully stacking small round snowballs in a circular dome shape on the snowy ground to build a snow lantern. Peeter gently places a snowball onto the ring structure, and Liisa carefully hands him another round snowball. They are working together happily.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "NII VALMIB ILUS LUMELATERN.",
+      "scene": "A neat, hollow dome-shaped snowball lantern stands completed on the ground. Peeter and Liisa stand right next to it, clapping their hands in delight and admiring their freshly built snow lantern structure.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "LIISA PANEB LATERNASSE VÄIKESE LAMBI.",
+      "scene": "Liisa kneels beside the snowball lantern, carefully placing a small battery-powered lantern light into the hollow opening of the snow lantern. Peeter leans forward, watching with wide curious eyes and a broad smile. The twilight sky is slightly darker now.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "LUMELATERN SÄRAB HELEDASTI PIMEDAS.",
+      "scene": "Close-up view of the snowball lantern glowing with a warm bright yellow light from inside. The light shines softly through the spaces between the snowballs onto the snow around it. Peeter and Liisa stand behind the lantern, illuminated by its warm glow.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "LAPSED VAATAVAD SÄRAVAT LATERNAT.",
+      "scene": "Peeter and Liisa sit side-by-side on the snow right next to the glowing snowball lantern, gazing peacefully at the warm yellow light under the evening sky. Soft golden light glows on their happy faces.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "PEETER JA LIISA ON RÕÕMSAD.",
+      "scene": "Peeter and Liisa give each other a cheerful high-five while standing next to the brightly shining snowball lantern in the snowy garden. Both children have big happy smiles. The warm glowing windows of the wooden house shine softly in the background.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    }
+  ]
+}
