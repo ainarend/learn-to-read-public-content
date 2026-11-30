@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-12",
+  "language": "et",
+  "title": "PEETER JA LIISA KÜPSETAVAD PIPARKOOKE",
+  "generatedAt": "2026-11-30T03:21:27.536Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "PEETER",
+      "type": "human",
+      "description": "Väike heledate juustega poiss, seljas kollane kampsun ja sinised püksid, ees väike valge põll. Rõõmus ja elevil näoilme, suured pruunid silmad. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "LIISA",
+      "type": "human",
+      "description": "Väike tumedate patsidega tüdruk, seljas punane kampsun ja roheline seelik, ees väike valge põll. Naeratav ja uudishimulik. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Köögi laud",
+      "description": "Cozy warm kitchen with light blue walls, wooden floor, a white wooden table in the center, and a single window in the back wall showing falling snowflakes outside. A small wooden clock hangs on the left wall. Warm sunlight and cozy indoor light illuminate the room. Cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "PEETER JA LIISA ON KÖÖGIS.",
+      "scene": "Peeter, a small boy with short blonde hair wearing a yellow sweater, blue pants, and a white apron, stands in the kitchen next to Liisa, a small girl with dark pigtails wearing a red sweater, green skirt, and a white apron. They are both smiling cheerfully, standing next to a central white wooden table in a bright kitchen with light blue walls, wooden floor, and a single window in the back showing gentle snowflakes falling outdoors.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NAD TAHAVAD KÜPSETADA MAGUSAID PIPARKOOKE.",
+      "scene": "Peeter and Liisa stand by the white wooden table in the light blue kitchen. On the table sits a wooden rolling pin and a ball of brown gingerbread dough. Peeter points excitedly at the dough, and Liisa claps her hands joyfully with a warm smile. Snow falls outside the window in the background.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "PEETER RULLIB TAIGNA LAUALE LAIALI.",
+      "scene": "Peeter leans forward over the white wooden table, holding a wooden rolling pin with both hands to roll out the brown gingerbread dough flat onto the table. White flour dust is lightly scattered around the dough. Liisa stands beside him watching enthusiastically with wide curious eyes. Light blue walls and wooden floor in background.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "LIISA VAJUTAB TAIGNASSE ILUSAD TÄHED.",
+      "scene": "Liisa presses a metal star-shaped cookie cutter firmly into the flat rolled-out brown dough on the white wooden table. Peeter stands next to her, smiling and watching carefully. Several neatly cut star shapes are visible in the dough. Cozy light blue kitchen setting with snowy window view.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "NAD PANEVAD PIPARKOOGID KUUMA AHJU.",
+      "scene": "Peeter and Liisa together hold the sides of a metal baking sheet covered with star-shaped dough cutouts, carefully sliding it into the warm glow of an open white stove oven in the kitchen. Both children look focused and happy. Light blue walls and wooden floor of the kitchen surround them.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "KÖÖK TÄITUB VÄGA HEA LÕHNAGA.",
+      "scene": "Peeter and Liisa sit at the white wooden table, resting their elbows on the table and taking deep happy sniffs. On a heat mat on the table sits the baking tray filled with freshly baked golden-brown gingerbread stars. Soft curl steam swirls rise up from the warm cookies. Snow falling outside the back window.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "PEETER JA LIISA KAUNISTAVAD PIPARKOOGID.",
+      "scene": "Peeter uses a small white icing tube to draw cute icing patterns on a baked star-shaped cookie on the white wooden table. Liisa carefully sprinkles colorful sugar dots onto another cookie. They both look engaged and delighted. Bright light blue kitchen background.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "VALMIS PIPARKOOGID ON VÄGA MAITSVAD.",
+      "scene": "A decorated wooden plate sits in the center of the white table, piled high with beautifully decorated star-shaped gingerbread cookies with white icing and colorful sprinkles. Peeter and Liisa stand behind the plate, proudly beaming at their creation with arms outstretched.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "PEETER JA LIISA SÖÖVAD PIPARKOOKE KOOS.",
+      "scene": "Peeter and Liisa sit side-by-side on wooden chairs at the white wooden table. Each child holds a decorated star gingerbread cookie and takes a happy bite, with big satisfied smiles. The wooden plate with remaining star cookies rests between them. Snowflake-filled window visible in the background.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    }
+  ]
+}

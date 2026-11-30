@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2026-12-11",
+  "latestDate": "2026-12-12",
   "stories": [
+    {
+      "date": "2026-12-12",
+      "title": "PEETER JA LIISA KÜPSETAVAD PIPARKOOKE",
+      "pageCount": 9,
+      "characters": [
+        "PEETER",
+        "LIISA"
+      ]
+    },
     {
       "date": "2026-12-11",
       "title": "RIHO JA SASSI EHITAVAD LUMEKINDLUST",
