@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-13",
+  "language": "et",
+  "title": "OTT JA MIU TOIDAVAD LINDE",
+  "generatedAt": "2026-11-30T03:29:06.080Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "ORAV OTT",
+      "type": "squirrel",
+      "description": "Väike oranž orav koheva sabaga, kandmas rohelist villast kampsunit ja kollast mütsi, suured uudishimulikud mustad silmad ja sõbralik naeratus. Armas ja rõõmsameelne multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "HIIR MIU",
+      "type": "mouse",
+      "description": "Väike hall hiir suurte ümarate kõrvadega, kandmas punast kootud salli ja siniseid pükse, armsad nööpsilmad ja rõõmus ilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Soe tuba",
+      "description": "Cozy room with warm light yellow walls, light wood floor, a large wooden window on the back wall showing snowy trees in the garden, a small wooden cupboard against the left wall, a small wooden table in the center, cozy round rug on the floor. Warm light from the window. Cartoon style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Lumine aed",
+      "description": "Snowy garden with soft white snow on the ground, a medium-sized bare winter tree on the right side, snow-covered evergreen trees in the background, a small wooden fence, crisp clear blue winter sky. Peaceful sunny winter atmosphere. Cartoon style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "OTT JA MIU ON SOOJAS TOAS.",
+      "scene": "Orav Ott, a small orange squirrel in a green sweater, and Hiir Miu, a small grey mouse in a red scarf, stand inside a cozy room with light yellow walls and a wooden floor. They are standing together near a large window, looking out with friendly curiosity. Warm light fills the room.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "ÕUES LENDAVAD VÄIKESED LINNUD.",
+      "scene": "Orav Ott and Hiir Miu stand right by the large wooden window inside the warm room, pointing outside. Through the clear window glass, several small cute winter birds are visible flying around in the snowy garden outside.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "NAD TAHAVAD LINDE AIDATA.",
+      "scene": "Inside the cozy yellow room, Orav Ott and Hiir Miu stand near a small wooden table. They are looking at each other with happy, helpful expressions, nodding thoughtfully as they plan to help the birds outside.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "OTT LEIAB KAPIST PALJU SEEMNEID.",
+      "scene": "Inside the cozy yellow room, Orav Ott opens a small wooden cupboard against the wall and happily holds out a pouch filled with sunflower seeds. Hiir Miu stands next to him, clapping hands with delight.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "MIU PANEB SEEMNED LINNUMAJASSE.",
+      "scene": "Inside the cozy yellow room, Hiir Miu stands at the wooden table carefully pouring sunflower seeds from the pouch into a cute wooden birdhouse resting on the table. Orav Ott stands beside Miu, watching with a cheerful smile.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "NAD VIIVAD LINNUMAJA AEDA PUULE.",
+      "scene": "In the sunny snowy garden, Orav Ott and Hiir Miu are standing near a bare tree branch. Ott holds up the wooden birdhouse while Miu hangs its string carefully on a low branch of the tree. Crisp snow covers the ground around them.",
+      "image": "page6.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 7,
+      "text": "LINNUD LENDAVAD KOHE SÖÖMA.",
+      "scene": "In the sunny snowy garden, several small colorful winter birds land on and around the wooden birdhouse hanging on the tree branch, happily pecking at the seeds inside. Orav Ott and Hiir Miu stand nearby in the snow, watching with big happy smiles.",
+      "image": "page7.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 8,
+      "text": "OTT JA MIU ON RÕÕMSAD.",
+      "scene": "In the sunny snowy garden, Orav Ott and Hiir Miu stand side by side in the soft white snow near the tree, waving happily toward the birds eating from the birdhouse. They both look joyful and proud.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    }
+  ]
+}
