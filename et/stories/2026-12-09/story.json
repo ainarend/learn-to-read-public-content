@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-09",
+  "language": "et",
+  "title": "MARI JA JUKU TOIDAVAD LINDE",
+  "generatedAt": "2026-11-30T02:52:34.852Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "MARI",
+      "type": "human",
+      "description": "Väike inimene (tüdruk), kellel on kollane talvejope, punane müts ja punased kindad. Temal on pruunid juuksed, suured pruunid silmad ja armas naeratav nägu. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "JUKU",
+      "type": "human",
+      "description": "Väike inimene (poiss), kellel on sinine talvejope, sinine müts ja rohelised kindad. Temal on heledad juuksed, uudishimulikud sinised silmad ja rõõmus näoilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Tuba akna all",
+      "description": "Cozy indoor room with light blue painted walls, light wooden floor, a white wooden table near a large window, and a red rug on the floor. Through the window, snowy pine trees and garden are visible. Warm daylight. Simple clean cartoon style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Lumine aed",
+      "description": "Snowy outdoor garden with deep white snow on the ground, a large bare apple tree with thick branches in the middle, pine trees covered in snow in the background, and a wooden fence. Clear winter day with soft sunshine. Simple clean cartoon style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "MARI JA JUKU VAATAVAD AKNAST.",
+      "scene": "Mari, a little girl wearing a yellow winter jacket and red hat, and Juku, a little boy in a blue jacket and blue hat, stand inside a room next to a large window. They are looking out the window at the snowy winter garden. The room has light blue walls and a wooden floor.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "ÕUES ON PALJU LUND.",
+      "scene": "Inside the cozy blue room, Mari and Juku point happily out the window. Outside, deep white snow covers the entire garden and pine trees are laden with thick snow caps.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "VÄIKESED LINNUD OTSIVAD SÖÖKI.",
+      "scene": "Mari and Juku lean closer to the window inside the room. Outside on the snowy window sill, two small cute winter birds (a red bullfinch and a yellow titmouse) are looking for food on the snow.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "JUKU VÕTAB KAUSIST SEEMNEID.",
+      "scene": "Inside the room at a simple white wooden table, Juku scoops small sunflower seeds from a small ceramic bowl into his gloved hand. Mari stands next to him watching eagerly. The room has light blue walls and a wooden floor.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "MARI PANEB SEEMNED MAJASSE.",
+      "scene": "At the same white table inside the room, Mari carefully pours sunflower seeds into a small wooden birdhouse. Juku holds the birdhouse steady for her with a warm smile.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "LAPSED VIIVAD MAJA AEDA.",
+      "scene": "Mari and Juku are walking outside in the snowy garden. Deep white snow is on the ground. Juku carries the wooden birdhouse filled with seeds. Mari walks beside him happily.",
+      "image": "page6.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 7,
+      "text": "JUKU RIPUTAB MAJA OKSA KÜLGE.",
+      "scene": "In the snowy garden, Juku reaches up to hang the small wooden birdhouse onto a sturdy branch of a big bare apple tree. Mari stands right next to him cheering with a bright expression.",
+      "image": "page7.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 8,
+      "text": "RÕÕMSAD LINNUD LENDAVAD SÖÖMA.",
+      "scene": "In the snowy garden, two cute small winter birds fly down and perch on the wooden birdhouse hanging from the apple tree branch, eating seeds. Mari and Juku stand nearby watching quietly with huge smiles.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 9,
+      "text": "MARI JA JUKU ON RÕÕMSAD.",
+      "scene": "Mari and Juku stand side by side in the snowy garden, hugging each other's shoulders playfully and clapping their hands. In the background, birds eat happily from the birdhouse on the tree branch.",
+      "image": "page9.png",
+      "location_id": "loc2"
+    }
+  ]
+}
