@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-08",
+  "language": "et",
+  "title": "OTT JA MINNA TEEVAD PIPARKOOKE",
+  "generatedAt": "2026-11-30T02:42:51.246Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "ORAV OTT",
+      "type": "squirrel",
+      "description": "Väike punakaspruun orav suurte kohevate kõrvatuttide ja koheva sabaga, kandmas rohelist kootud kampsunit, sõbralik ja rõõmus näoilme. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "HIIR MINNA",
+      "type": "mouse",
+      "description": "Väike hall hiir suurte ümarate kõrvadega, kandmas kollast kootud kampsunit, uudishimulikud säravad silmad ja armas naeratus. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Hubane köök",
+      "description": "Cozy kitchen with light cream walls, a dark wooden countertop, a large window on the back wall showing falling snow outside. A red baking oven is visible on the right wall. Warm light fills the room. A wooden kitchen table stands in the center. Cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "OTT JA MINNA ON KÖÖGIS.",
+      "scene": "Orav Ott (a small reddish-brown squirrel in a green sweater) and Hiir Minna (a small gray mouse in a yellow sweater) stand together in a cozy kitchen. They are looking happily at a wooden table in front of them. The kitchen has light cream walls, a wooden table, and a window showing gently falling snow outside. Cartoon style, landscape view.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NAD TEEVAD VÄRSKEID PIPARKOOKE.",
+      "scene": "Orav Ott and Hiir Minna stand by the wooden table. On the table sits a big lump of dark brown gingerbread dough, a rolling pin, and small cookie cutters. Ott points at the dough excitedly while Minna claps her hands in joy. Warm light streams through the kitchen window. Cartoon style, landscape view.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "OTT RULLIB PRUUNI TAIGNAT.",
+      "scene": "Orav Ott stands at the wooden table, holding a wooden rolling pin with both hands and rolling out the dark brown gingerbread dough into a flat circle. Hiir Minna stands beside him watching intently. Flour is lightly dusted on the table. Cartoon style, landscape view.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "MINNA VORMIB TÄHESID JA SÜDAMEID.",
+      "scene": "Hiir Minna uses metal cookie cutters to press star and heart shapes into the flat rolled gingerbread dough on the wooden table. Orav Ott stands next to her, smiling as he holds a cookie sheet ready. Cartoon style, landscape view.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "NAD PANEVAD KOOGID AHJU.",
+      "scene": "Orav Ott carefully carries a baking tray filled with unbaked star and heart gingerbread cookies towards the open red oven on the right side of the kitchen. Hiir Minna holds the oven door open for him, both looking happy and proud. Cartoon style, landscape view.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "PIPARKOOGID KÜPSEVAD SOOJAS AHJUS.",
+      "scene": "Orav Ott and Hiir Minna sit side by side on small wooden stools in front of the red oven, looking inside through the glowing warm window of the oven door where the gingerbread cookies are baking. Steam gently rises. Cartoon style, landscape view.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "OTT JA MINNA SÖÖVAD PIPARKOOKE.",
+      "scene": "Orav Ott and Hiir Minna sit at the wooden table. In front of them is a plate filled with freshly baked, warm gingerbread stars and hearts. Ott holds a star cookie up to his mouth, while Minna happily nibbles a heart cookie. Cartoon style, landscape view.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "MAGUSAD KOOGID MAITSEVAD HÄSTI.",
+      "scene": "Orav Ott and Hiir Minna sit together at the wooden table, both holding a gingerbread cookie and giving a thumbs up with joyful, satisfied expressions. Snow falls peacefully outside the kitchen window in the warm background. Cartoon style, landscape view.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    }
+  ]
+}
