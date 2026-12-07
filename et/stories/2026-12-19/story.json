@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-19",
+  "language": "et",
+  "title": "SIMO JA MINNA TEEVAD LUMEMEMME",
+  "generatedAt": "2026-12-07T03:07:47.455Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "SIIL SIMO",
+      "type": "hedgehog",
+      "description": "Väike pruunikas siil pehmete okastega, kandmas sinist villast mütsi ja punaseid labakindaid, suurte mustade silmade ja rõõmsa näoilmega. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "HIIR MINNA",
+      "type": "mouse",
+      "description": "Väike helepruun hiir suurte ümarate kõrvade ja pika sabaga, kandmas kollast salli ja rohelisi kindaid, säravate silmade ja sõbraliku ilmega. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumine aed",
+      "description": "Snowy backyard garden with deep white snow covering the ground, a low wooden fence in the background, green pine trees heavily sprinkled with snow, soft winter daylight under a pale blue sky. Cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "SIMO JA MINNA MÄNGIVAD LUMES.",
+      "scene": "Siil Simo (wearing a blue winter beanie and red mittens) and Hiir Minna (wearing a yellow scarf and green mittens) are standing side by side in the snowy garden, looking happily at the thick white snow on the ground. Snowy backyard with a wooden fence and snowy pine trees in the background.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NAD TAHAVAD TEHA SUURT LUMEMEMME.",
+      "scene": "Siil Simo and Hiir Minna are standing together in the snowy garden, gesturing excitedly with open arms as they decide to build a snowman. Deep snow covers the ground, with snowy pine trees behind them.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "SIMO VEERETAB ÜHE SUURE PALLI.",
+      "scene": "Siil Simo is pushing and rolling a large round ball of snow across the ground. Hiir Minna watches him cheerfully from nearby. Snowy garden setting with wooden fence in background.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "MINNA VEERETAB TEISE VÄIKSE PALLI.",
+      "scene": "Hiir Minna is rolling a slightly smaller snowball across the white snow, smiling happily. Siil Simo stands beside the first big snowball, clapping his hands. Snowy garden background.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "NAD PANEVAD PALLID KOKKU.",
+      "scene": "Siil Simo and Hiir Minna work together, placing the smaller snowball on top of the large base snowball to form the body of the snowman. Snowy garden with pine trees behind them.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "MINNA PANEB LUMEMEMMELE PORGANDIST NINA.",
+      "scene": "Hiir Minna reaches up and carefully places a bright orange carrot in the center of the top snowball as a nose for the snowman. Siil Simo holds a small bowl of pebble buttons. Snowy garden setting.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "SIMO PANEB PÄHE SOOJA MÜTSI.",
+      "scene": "Siil Simo stands on tiptoes to place a bright red warm winter hat on the top of the snowman's head. Hiir Minna smiles widely as she watches. Snowy garden setting.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "LUMEMEMM ON NÜÜD VALMIS.",
+      "scene": "The finished cute snowman stands tall with a carrot nose, pebble eyes, twig arms, and a red hat. Siil Simo and Hiir Minna stand next to their creation, looking proud and smiling. Snowy garden background.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "SIMO JA MINNA TANTSIVAD RÕÕMSALT.",
+      "scene": "Siil Simo and Hiir Minna hold hands and dance around the completed snowman in the snowy garden, laughing joyfully. Soft winter light, pine trees in the background.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    }
+  ]
+}
