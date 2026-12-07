@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2026-12-14",
+  "latestDate": "2026-12-15",
   "stories": [
+    {
+      "date": "2026-12-15",
+      "title": "SASSI JA JUSSI LUMELATERN",
+      "pageCount": 10,
+      "characters": [
+        "SIIL SASS",
+        "JÄNES JUSS"
+      ]
+    },
     {
       "date": "2026-12-14",
       "title": "KITI JA MUKU SÕIDAVAD SAANIGA",

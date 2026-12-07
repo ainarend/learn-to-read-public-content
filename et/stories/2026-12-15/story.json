@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-15",
+  "language": "et",
+  "title": "SASSI JA JUSSI LUMELATERN",
+  "generatedAt": "2026-12-07T02:32:17.421Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "SIIL SASS",
+      "type": "hedgehog",
+      "description": "Väike hall siil pehmete okastega, kandmas rohelist kudumsalli ja rohelisi kindaid. Armsad suured pruunid silad, rõõmus näoilme. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "JÄNES JUSS",
+      "type": "rabbit",
+      "description": "Väike valge jänes pikkade kõrvade ja pehme koheva sabaga, kandmas punast mütsi ja punaseid kindaid. Sõbralik ja särav naeratus. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumine õu majakese ees",
+      "description": "Snowy yard outside a cozy wooden cottage at twilight in winter. A small wooden cottage with a red roof and warm light glowing from its window is visible in the right background. Deep soft white snow covers the ground and surrounding pine trees. The atmosphere is serene, magical, and wintery under a deep blue evening sky. Cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "SASS JA JUSS ON ÕUES.",
+      "scene": "Siil Sassi (small hedgehog with a green scarf) and Jänes Juss (white bunny with a red hat and gloves) are standing together in the snow-covered yard outside a small red-roofed wooden cottage at twilight. They are smiling warmly at each other in the soft winter snow. Snow-covered pine trees surround the yard.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "LUMI ON PEHME JA VALGE.",
+      "scene": "Siil Sassi and Jänes Juss stand in the snow-covered yard. Jänes Juss is kneeling down, gently touching the fresh white snow with his red mittened paws, while Siil Sassi scoops up a handful of fluffy snow. Soft flakes fall lightly around them.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "JUSS VEERETAB PALJU LUMEPALLE.",
+      "scene": "Jänes Juss is rolling a smooth round snowball across the deep snow on the ground. Next to him, three completed round snowballs are sitting on the ground. Siil Sassi watches happily with a cheerful grin in the snowy yard.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "SASS LADUB PALLID ILUSAKS TORNIKS.",
+      "scene": "Siil Sassi carefully stacks the round snowballs on top of each other in a circular dome shape on the snowy ground to make a hollow snow lantern structure. Jänes Juss holds up another small snowball to give to Siil Sassi.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "NAD TEEVAD VALMIS ILUSA LUMELATERNA.",
+      "scene": "Siil Sassi and Jänes Juss stand beside the finished dome-shaped snow lantern made of round snowballs, which has a small open cavity inside. Both characters clap their mittened hands with big excited smiles in the snowy yard.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "SASS TOOB MAJAST KOLLASE KÜÜNLA.",
+      "scene": "Siil Sassi is walking carefully across the snowy yard from the cottage doorway, holding a warm yellow LED tea-light candle in his small paws. Jänes Juss stands by the snow lantern, waving eagerly.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "JUSS PANEB KÜÜNLA LATERNA SISSE.",
+      "scene": "Jänes Juss kneels carefully on the snowy ground and places the glowing yellow candle inside the snow snowball lantern through its front opening. Siil Sassi leans closer, watching with wide curious eyes.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "KÜÜNAL SÄRAB PEHMES LUMES HELEDASTI.",
+      "scene": "The completed snow lantern glows with a warm, magical golden light from inside, illuminating the snow balls and surrounding snow in the dusk light. Siil Sassi and Jänes Juss look at the glowing lantern with wonder.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "SASS JA JUSS VAATAVAD VALGUST.",
+      "scene": "Siil Sassi and Jänes Juss are sitting side by side in the snow, gazing peacefully at the warmly glowing snow lantern. The evening sky is deep blue with gentle stars, and the cozy cottage window glows softly nearby.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 10,
+      "text": "MÕLEMAD SÕBRAD ON VÄGA RÕÕMSAD.",
+      "scene": "Siil Sassi and Jänes Juss cheer and raise their arms in joy next to their brightly glowing snow lantern. Both friends have huge happy smiles in the peaceful winter dusk.",
+      "image": "page10.png",
+      "location_id": "loc1"
+    }
+  ]
+}
