@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-17",
+  "language": "et",
+  "title": "RASMUS JA KERTU TOIDAVAD LINDE",
+  "generatedAt": "2026-12-07T02:50:14.793Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "RASMUS",
+      "type": "human",
+      "description": "Väike poiss tumedate lühikeste juustega, seljas sinine talvejope ja punane kootud müts, suured uudishimulikud silmad ja rõõmus näoilme. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "KERTU",
+      "type": "human",
+      "description": "Väike tüdruk heledate patsidega, seljas kollane talvejope ja roheline kootud müts, sõbralik ja naerusuine. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Soe köök",
+      "description": "Cozy bright kitchen with light blue walls, wooden floor, and a large window on the back wall showing soft snowfall outside. In the center is a simple wooden table with two small chairs. Warm sunlight through the window creates a safe and cheerful atmosphere. Cartoon illustration style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Lumine aed",
+      "description": "Snowy garden with a wooden fence and soft snowdrifts on the ground. A large apple tree with bare, snow-covered branches stands on the right. Warm soft daylight under a pale blue winter sky. Cartoon illustration style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "RASMUS JA KERTU ON KÖÖGIS.",
+      "scene": "Inside the cozy kitchen with light blue walls and wooden floor. Rasmus, a boy in a blue sweater, and Kertu, a girl with blonde pigtails in a yellow sweater, are standing together near the wooden table, smiling and waving happily towards the camera. Outside the large window behind them, snow is gently falling.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "ÕUES SAJAB PALJU LUND.",
+      "scene": "Inside the same cozy kitchen with light blue walls. Rasmus and Kertu are standing close together by the big clear window, looking outside with joyful expressions. Outside, fluffy white snowflakes fall through the soft winter air onto snowy garden trees.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "LINNUD OTSIVAD LUMES TOITU.",
+      "scene": "Inside the cozy kitchen with light blue walls. Rasmus and Kertu stand by the wooden table looking at two small cute winter birds perched on the snowy window sill outside the glass, looking for food.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "KERTU VÕTAB KAUSIST SEEMNEID.",
+      "scene": "Inside the cozy kitchen with light blue walls. Kertu stands at the wooden table, carefully taking small bird seeds with her hand from a wide bowl placed on the table. Rasmus stands beside her, holding a small wooden birdhouse box on the table.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "RASMUS PANEB SEEMNED MAJAKESSE.",
+      "scene": "Inside the cozy kitchen with light blue walls. Rasmus carefully pours seeds into the small wooden birdhouse resting on the wooden table. Kertu smiles brightly while watching him.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "NAD RIPUTAVAD LINNUMAJA PUU OKSALE.",
+      "scene": "Outside in the snowy garden. Rasmus, wearing his blue winter jacket and red hat, and Kertu, wearing her yellow winter jacket and green hat, stand under a snow-covered apple tree. Rasmus gently hangs the wooden birdhouse onto a sturdy tree branch.",
+      "image": "page6.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 7,
+      "text": "VÄIKESED LINNUD LENDAVAD MAJA JUURDE.",
+      "scene": "Outside in the snowy garden near the apple tree. Rasmus and Kertu stand a few steps back in the soft snow, smiling happily. Several small, cute winter birds fly towards and land near the wooden birdhouse on the branch.",
+      "image": "page7.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 8,
+      "text": "LINNUD SÖÖVAD MÕNUGA SEEMNEID.",
+      "scene": "Outside in the snowy garden near the apple tree. Two small cheerful birds are perched on the wooden birdhouse, happily pecking at seeds inside. Rasmus and Kertu stand nearby in the snow, watching with joyful smiles.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 9,
+      "text": "RASMUS JA KERTU ON VÄGA RÕÕMSAD.",
+      "scene": "Outside in the snowy garden. Rasmus and Kertu stand together in front of the snow-covered tree with the birdhouse hanging behind them. They hold hands and smile warmly with big happy expressions.",
+      "image": "page9.png",
+      "location_id": "loc2"
+    }
+  ]
+}
