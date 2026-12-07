@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2026-12-13",
+  "latestDate": "2026-12-14",
   "stories": [
+    {
+      "date": "2026-12-14",
+      "title": "KITI JA MUKU SÕIDAVAD SAANIGA",
+      "pageCount": 10,
+      "characters": [
+        "KASS KITI",
+        "KOER MUKU"
+      ]
+    },
     {
       "date": "2026-12-13",
       "title": "OTT JA MIU TOIDAVAD LINDE",

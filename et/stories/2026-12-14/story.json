@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-14",
+  "language": "et",
+  "title": "KITI JA MUKU SÕIDAVAD SAANIGA",
+  "generatedAt": "2026-12-07T02:22:59.789Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "KASS KITI",
+      "type": "cat",
+      "description": "Väike oranž kass valge kõhu ja käppadega, kandmas rohelist mütsi ja salli, suured uudishimulikud silmad ja rõõmus ilme. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "KOER MUKU",
+      "type": "dog",
+      "description": "Väike pruun koer loperdavate kõrvadega, kandmas sinist kootud kampsunit ja kollaseid kindaid, sõbralik ja naeratav näoilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumise mäe tipp",
+      "description": "A sunny snow-covered hill top in a winter park with pine trees covered in snow in the background, clear blue winter sky, soft white snow blanket on the ground. Cartoon style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Lumise mäe allosa",
+      "description": "The bottom of a gentle snow-covered hill in a winter park, surrounded by snow-covered pine trees, soft snow mounds, bright sunny winter day with blue sky. Cartoon style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "KASS KITI JA KOER MUKU LÄHEVAD MÄELE.",
+      "scene": "Kass Kiti (orange cat with green hat and scarf) and Koer Muku (brown dog in blue sweater) standing together on top of a sunny snow-covered hill in a winter park with snow-capped pine trees behind them. Cartoon style.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NAD VÕTAVAD KAASA PUNASE SAANI.",
+      "scene": "Kass Kiti and Koer Muku standing on top of the snowy hill, together holding the rope of a bright red wooden sled. Clear blue sky and snowy pine trees background.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "KITI ISTUB PUNASELE SAANILE.",
+      "scene": "Kass Kiti sitting happily at the front of the red wooden sled on top of the snowy hill. Koer Muku stands right next to the sled, smiling and ready to join.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "MUKU ISTUB KITI TAHA.",
+      "scene": "Kass Kiti is sitting on the front of the red wooden sled, and Koer Muku sits right behind Kiti on the same sled at the top of the hill. Both are ready to ride down.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "SAAN HAKKAB MÄEST ALLA SÕITMA.",
+      "scene": "The bright red wooden sled with Kass Kiti in front and Koer Muku behind starts sliding forward over the edge of the snowy hill. Both animals look excited with happy expressions.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "SAAN SÕIDAB VÄGA KIIRESTI.",
+      "scene": "The bright red sled carrying Kass Kiti and Koer Muku glides smoothly down the snowy slope. Their winter scarves flutter slightly in the wind, snowy pine trees in background.",
+      "image": "page6.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 7,
+      "text": "VALGE LUMI LENDAB ÜLES.",
+      "scene": "The red sled speeds down the snowy hill, splashing up soft powdery white snow around Kass Kiti and Koer Muku. Both animals are cheering joyfully with open arms.",
+      "image": "page7.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 8,
+      "text": "SAAN PEATUB PEHMES LUMES.",
+      "scene": "The red sled comes to a soft gentle stop at the bottom of the hill in a soft mound of snow. Kass Kiti and Koer Muku are sitting safely in the sled, smiling.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 9,
+      "text": "KITI JA MUKU NAERAVAD RÕÕMSALT.",
+      "scene": "Kass Kiti and Koer Muku sit in the soft snow beside the red sled at the bottom of the hill, laughing happily together with cheerful hand gestures.",
+      "image": "page9.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 10,
+      "text": "TALVINE SÕIT OLI VÄGA LÕBUS.",
+      "scene": "Kass Kiti and Koer Muku stand together next to their red sled at the bottom of the snowy hill, holding hands and smiling big towards the reader under a bright sunny winter sky.",
+      "image": "page10.png",
+      "location_id": "loc2"
+    }
+  ]
+}
