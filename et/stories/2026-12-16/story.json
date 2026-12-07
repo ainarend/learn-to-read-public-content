@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-16",
+  "language": "et",
+  "title": "MARI JA PEETER KÜPSETAVAD PIPARKOOKE",
+  "generatedAt": "2026-12-07T02:40:02.018Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "MARI",
+      "type": "human",
+      "description": "Väike 5-aastane inimene, lahkete silmadega tüdruk, kellel on helepruunid patsid, punane talvine kampsun ja sinised püksid. Rõõmus ja sõbralik näoilme, armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "PEETER",
+      "type": "human",
+      "description": "Väike 6-aastane inimene, lõbus poiss lühikeste tumedate juustega, kellel on roheline kampsun ja pruunid püksid. Rõõmsameelne ja aktiivne näoilme, armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Kodu köök",
+      "description": "Cozy warm kitchen with light yellow walls, dark wooden floor, and a single square window on the back wall showing a snowy winter garden with white snow outside. In the center is a sturdy wooden kitchen table. Warm sunlight and cozy lamp light fill the room. Simple clean style, cute cartoon aesthetic.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "MARI JA PEETER ON KÖÖGIS.",
+      "scene": "Mari and Peeter stand together in the center of a cozy kitchen. Mari has brown braids, wearing a red winter sweater and blue pants. Peeter has short dark hair, wearing a green sweater and brown pants. They are smiling warmly. The kitchen has light yellow walls, a wooden floor, a central wooden table, and a window in the background showing white winter snow outside. Cartoon style.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NEIL ON HEA MÕTE.",
+      "scene": "Mari and Peeter stand near the wooden kitchen table, looking at each other with happy excited expressions and raised hands as if having a great idea. The cozy kitchen setup remains unchanged with yellow walls, wooden floor, and snowy window view.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "NAD TEEVAD MAGUSAT TAIGNAT.",
+      "scene": "Mari and Peeter stand at the wooden kitchen table. Mari gently pours flour from a small paper bag into a big ceramic bowl on the table, while Peeter stirs the dough in the bowl with a big wooden spoon. Both children look focused and cheerful. Yellow walls and snowy window in background.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "MARI RULLIB TAIGNAT LAUAL.",
+      "scene": "Mari stands at the wooden table in the kitchen, rolling out brown gingerbread dough flat on the table with a wooden rolling pin. Peeter stands right beside her watching happily with hands on the table edge. Same clean yellow kitchen background.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "PEETER VAJUTAB TAIGNASSE KUJUSID.",
+      "scene": "Peeter stands at the wooden kitchen table, pressing star-shaped and heart-shaped cookie cutters into the flat brown dough. Mari stands next to him holding a baking tray, smiling broadly. Same cozy yellow kitchen with snowy window behind them.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "NAD PANEVAD PIPARKOOGID AHJU.",
+      "scene": "Mari and Peeter together hold a baking sheet filled with cute gingerbread cookie shapes and carefully place it into the open baking oven in the kitchen. Both children look happy and proud. Kitchen setup remains identical.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "KÖÖK LÕHNAB VÄGA HÄSTI.",
+      "scene": "Mari and Peeter stand in the middle of the kitchen with their eyes happily closed and broad smiles, breathing in the delightful aroma of baking gingerbread cookies. Warm cozy lighting fills the yellow kitchen.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "MARI JA PEETER SÖÖVAD PIPARKOOKE.",
+      "scene": "Mari and Peeter sit on wooden chairs at the kitchen table, happily eating baked star and heart gingerbread cookies from a white plate in front of them. Snow is visible through the window outside. Warm and joyful ending scene.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    }
+  ]
+}
