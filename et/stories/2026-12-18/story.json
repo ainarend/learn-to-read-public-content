@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-18",
+  "language": "et",
+  "title": "REIN JA OTT SÕIDAVAD SAANIGA",
+  "generatedAt": "2026-12-07T02:58:13.536Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "REBANE REIN",
+      "type": "fox",
+      "description": "Väike oranž rebane koheva sabaga, kandmas rohelist kootud mütsi ja kollast salli, sõbralikud säravad silmad ja rõõmus naeratus. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "ORAV OTT",
+      "type": "squirrel",
+      "description": "Väike pruun orav suurte kõrvapintslite ja koheva sabaga, kandmas punaseid kindaid ja sinise-valge triibulist salli, uudishimulikud silmad ja lõbus ilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumene park ja lumemägi",
+      "description": "A snowy winter park featuring a large gentle sledding hill covered in smooth white snow. In the background are tall green pine trees dusted with fluffy white snow under a clear blue winter sky with sunny light. Crisp winter daytime atmosphere, clean wooden fence on the left edge. Cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "REBANE REIN JA ORAV OTT ON ÕUES.",
+      "scene": "Rebane Rein (wearing a green knit hat and yellow scarf) and Orav Ott (wearing red mittens and a blue-white striped scarf) stand together at the bottom of a snowy hill in a winter park. Sunlight shines bright, pine trees in the background are covered in snow. Rein and Ott are looking around happily with big friendly smiles.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "ÕUES SAJAB VALGET PEHMET LUND.",
+      "scene": "Gentle white snowflakes slowly float down from the clear light blue sky. Rebane Rein holds out a yellow-gloved hand to catch a snowflake, while Orav Ott looks up happily catching snowflakes with his red mittens. The snowy park ground is soft white.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "OTT VÕTAB ILUSA PUNASE SAANI.",
+      "scene": "Orav Ott pulls a bright red wooden sled out onto the snow by a sturdy rope. Rebane Rein stands next to him, pointing excitedly towards the hill. The red sled contrasts brightly against the fresh white snow.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "SÕBRAD RONIVAD KÕRGE LUMEMÄE OTSA.",
+      "scene": "Rebane Rein and Orav Ott are walking up the snowy hill together. Ott is pulling the red sled by its rope behind him up the gentle slope. Rein walks alongside him, helping push from behind. Small paw prints are visible in the snow behind them.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "REIN JA OTT ISTUVAD SAANI PEALE.",
+      "scene": "At the top of the snowy hill, Rebane Rein and Orav Ott sit closely together on the red wooden sled. Rein is sitting in front holding the rope handles, and Ott is sitting right behind him, holding onto Rein's shoulders. Both have wide excited smiles.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "SAAN SÕIDAB KIIRESTI MÄEST ALLA.",
+      "scene": "The red wooden sled glides swiftly down the gentle snow slope. Rebane Rein and Orav Ott ride the sled together, their scarves flying back in the wind. Snow sprays up gently from under the sled skids as they zoom down.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "SÕBRAD NAERAVAD JA HÕIKAVAD RÕÕMSALT.",
+      "scene": "Near the bottom of the hill, the red sled slows down safely. Rebane Rein throws both arms in the air laughing with glee, and Orav Ott cheers joyfully. Both animal friends are thrilled and full of delight.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "LUMEMÄEL SÕITA ON VÄGA LÕBUS.",
+      "scene": "Rebane Rein and Orav Ott stand together at the bottom of the hill next to their red sled, hugging each other in high spirits. The snowy park around them glimmers in the sun, showing their sled tracks leading down the hill.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    }
+  ]
+}
