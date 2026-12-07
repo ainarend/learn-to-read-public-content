@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2026-12-19",
+  "latestDate": "2026-12-20",
   "stories": [
+    {
+      "date": "2026-12-20",
+      "title": "MUKI JA MIISU TEEVAD PIPARKOOKE",
+      "pageCount": 9,
+      "characters": [
+        "KOER MUKI",
+        "KASS MIISU"
+      ]
+    },
     {
       "date": "2026-12-19",
       "title": "SIMO JA MINNA TEEVAD LUMEMEMME",

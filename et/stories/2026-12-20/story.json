@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-20",
+  "language": "et",
+  "title": "MUKI JA MIISU TEEVAD PIPARKOOKE",
+  "generatedAt": "2026-12-07T03:16:37.654Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "KOER MUKI",
+      "type": "dog",
+      "description": "Väike pruun koer valge kõhualuse ja pikkade pehmete kõrvadega, kandmas kollast põlle, sõbralik ja rõõmsameelne naeratus. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "KASS MIISU",
+      "type": "cat",
+      "description": "Väike valge kass hallide tähnidega ja roheliste silmadega, kandmas punast põlle, uudishimulik ja lõbus ilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Kodu köök",
+      "description": "Cozy, warm kitchen with light mint-green walls, light wooden floorboards, a small square wooden table in the center, a red brick oven on the right wall, a single window on the back wall showing soft falling snow outside, and a pink shelf with jars on the left wall. Warm sunlight and cozy lighting. Simple clean visual design, cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "MUKI JA MIISU ON KÖÖGIS.",
+      "scene": "Koer Muki wearing a yellow apron and Kass Miisu wearing a red apron are standing together in a cozy kitchen with mint-green walls, wooden floor, and a wooden table in the center. A single window shows falling snow outside. They both smile happily at each other.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NAD TEEVAD KOOS PIPARKOOKE.",
+      "scene": "Koer Muki (brown dog in yellow apron) and Kass Miisu (white cat in red apron) stand at the wooden table in the cozy kitchen. On the wooden table sits a dark brown ball of gingerbread dough and a wooden rolling pin. Both characters look excited to bake.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "MUKI RULLIB TAIGNAT LAUAL.",
+      "scene": "Koer Muki (brown dog in yellow apron) holds a wooden rolling pin with both paws, rolling the brown gingerbread dough flat on the wooden table. Kass Miisu (white cat in red apron) stands next to him, watching attentively with a wide smile.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "MIISU VAJUTAB TAIGNAST TÄHED.",
+      "scene": "Kass Miisu (white cat in red apron) uses a star-shaped cookie cutter to press star shapes into the flat brown gingerbread dough on the wooden table. Koer Muki (brown dog in yellow apron) watches happily beside her.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "NAD PANEVAD PIPARKOOGID AHJU.",
+      "scene": "Koer Muki (brown dog in yellow apron) carefully holds a metal baking tray filled with unbaked star gingerbread cookies, putting it inside the open warm red brick oven. Kass Miisu (white cat in red apron) stands beside him, holding the oven door open.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "KÖÖGIS LÕHNAB VÄGA HÄSTI.",
+      "scene": "Koer Muki (brown dog in yellow apron) and Kass Miisu (white cat in red apron) sit side by side on wooden stools near the closed red brick oven, sniffing the air happily with closed eyes and big joyful grins. Soft whimsical warm curls of aroma float near the oven.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "PIPARKOOGID ON NÜÜD VALMIS.",
+      "scene": "Koer Muki (brown dog in yellow apron) proudly holds a wooden platter stacked with warm, golden-brown star gingerbread cookies. Kass Miisu (white cat in red apron) claps her paws with happiness beside him.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "MUKI JA MIISU SÖÖVAD PIPARKOOKE.",
+      "scene": "Koer Muki (brown dog) and Kass Miisu (white cat) sit at the wooden table in the cozy kitchen, each holding a freshly baked star gingerbread cookie and taking a happy bite. A plate with more gingerbread stars rests between them.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "NENDE PIPARKOOGID ON VÄGA MAITSVAD.",
+      "scene": "Koer Muki (brown dog) and Kass Miisu (white cat) sit together at the wooden table with their platter of gingerbread cookies, giving enthusiastic thumbs up and laughing joyfully. Outside the window, snow falls softly.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    }
+  ]
+}
