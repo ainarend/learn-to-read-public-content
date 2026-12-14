@@ -57,8 +57,8 @@
     },
     {
       "pageNumber": 4,
-      "text": "MUKU ISTUB KITI TAHA.",
-      "scene": "Kass Kiti is sitting on the front of the red wooden sled, and Koer Muku sits right behind Kiti on the same sled at the top of the hill. Both are ready to ride down.",
+      "text": "MUKU SEISAB SAANI KÕRVAL.",
+      "scene": "Kass Kiti is sitting on the red wooden sled at the top of the hill. Koer Muku stands next to the sled, smiling.",
       "image": "page4.png",
       "location_id": "loc1"
     },
@@ -71,8 +71,8 @@
     },
     {
       "pageNumber": 6,
-      "text": "SAAN SÕIDAB VÄGA KIIRESTI.",
-      "scene": "The bright red sled carrying Kass Kiti and Koer Muku glides smoothly down the snowy slope. Their winter scarves flutter slightly in the wind, snowy pine trees in background.",
+      "text": "MUKU JOOKSEB SAANI JÄREL.",
+      "scene": "Kass Kiti rides the red sled down the snowy slope while Koer Muku runs happily behind the sled. Snowy pine trees in background.",
       "image": "page6.png",
       "location_id": "loc2"
     },
@@ -85,8 +85,8 @@
     },
     {
       "pageNumber": 8,
-      "text": "SAAN PEATUB PEHMES LUMES.",
-      "scene": "The red sled comes to a soft gentle stop at the bottom of the hill in a soft mound of snow. Kass Kiti and Koer Muku are sitting safely in the sled, smiling.",
+      "text": "NÜÜD SÕIDAVAD NAD KOOS.",
+      "scene": "Kass Kiti and Koer Muku sit together on the red sled, gliding gently down the lower part of the snowy hill, both smiling.",
       "image": "page8.png",
       "location_id": "loc2"
     },
