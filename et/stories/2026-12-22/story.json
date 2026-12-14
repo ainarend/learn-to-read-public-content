@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-22",
+  "language": "et",
+  "title": "PEETER JA LIISA SÖÖDAVAD LINDE",
+  "generatedAt": "2026-12-14T09:37:31.702Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "PEETER",
+      "type": "human",
+      "description": "Väike inimene, poiss nimega Peeter. Tumehall talvemüts, punane soe jope, sinised püksid ja kollased saapad. Pruunid lühikesed juuksed, sõbralik ja uudishimulik näoilme. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "LIISA",
+      "type": "human",
+      "description": "Väike inimene, tüdruk nimega Liisa. Kollane talvemüts tuttiga, roheline soe jope, tumedad püksid ja punased saapad. Heledad patsidega juuksed, rõõmus ja särav naeratus. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Soe köök",
+      "description": "Cozy warm kitchen with yellow painted walls, clean wooden floor, a sturdy wooden table in the center, and a single window on the back wall showing soft snowfall outside. Bright and warm atmosphere, simple cartoon style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Lumine aed",
+      "description": "Snowy backyard garden with soft white snow covering the ground, a single small green spruce tree in the center, a simple wooden fence in the background, and gentle snowflakes falling softly. Peaceful winter cartoon style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "PEETER JA LIISA ON TOAS.",
+      "scene": "Peeter and Liisa stand together inside a warm kitchen with yellow walls and a wooden floor. Peeter wears a red jacket and gray hat, while Liisa wears a green jacket and yellow beanie. They smile happily at each other near a wooden table. Sunlight streams gently from a window in the background.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NENDEL ON HEA MÕTE.",
+      "scene": "Peeter and Liisa stand at the wooden kitchen table. On the table sits a wooden bowl with bird seeds and small bird treats. Peeter points excitedly at the seeds while Liisa claps her hands cheerfully. Cozy kitchen background with yellow walls.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "NAD PANEVAD SEEMNEID KAUSSI.",
+      "scene": "Peeter and Liisa stand at the wooden kitchen table. Liisa carefully holds a small bag and pours seeds into a wooden bowl, while Peeter holds a string tied to a seed treat. Warm and cozy kitchen background.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "LAPSED LÄHEVAD LUMISELE ÕUE.",
+      "scene": "Peeter and Liisa walk outside into a snowy garden. Peeter wears his red winter jacket, blue pants, and gray hat, carrying the wooden bowl with seeds. Liisa wears her green jacket and yellow beanie, holding a seed ornament. White snow on ground, wooden fence in background.",
+      "image": "page4.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 5,
+      "text": "ÕUES ON VÄIKE KUUSK.",
+      "scene": "Peeter and Liisa stand beside a small green spruce tree in the snowy yard. The spruce tree has soft snow dusting its green branches. Peeter holds the wooden bowl with seeds, looking up at the tree excitedly. Gentle snowfall in the air.",
+      "image": "page5.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 6,
+      "text": "NAD RIPUTAVAD SÖÖKI OKSELE.",
+      "scene": "Peeter and Liisa stand close to the small spruce tree. Liisa carefully hangs the seed ornament on a spruce branch using its string, while Peeter holds up the bowl of seeds to help her. Happy, focused expressions on their faces.",
+      "image": "page6.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 7,
+      "text": "VÄIKESED LINNUD LENDAVAD KOHALE.",
+      "scene": "Three small colorful winter birds (bullfinches) fly down and perch softly on the branches of the small spruce tree right near the seed treat. Peeter and Liisa stand back a step in the snow, watching quietly with big delighted eyes.",
+      "image": "page7.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 8,
+      "text": "PEETER JA LIISA VAATAVAD LINDE.",
+      "scene": "Peeter and Liisa stand side by side in the snowy garden, holding hands and smiling warmly as they watch the small birds eating happily on the spruce tree branches. A magical, peaceful winter scene.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    }
+  ]
+}

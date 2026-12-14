@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2026-12-20",
+  "latestDate": "2026-12-22",
   "stories": [
+    {
+      "date": "2026-12-22",
+      "title": "PEETER JA LIISA SÖÖDAVAD LINDE",
+      "pageCount": 8,
+      "characters": [
+        "PEETER",
+        "LIISA"
+      ]
+    },
     {
       "date": "2026-12-20",
       "title": "MUKI JA MIISU TEEVAD PIPARKOOKE",
