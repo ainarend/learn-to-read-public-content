@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-29",
+  "language": "et",
+  "title": "HIIR MIINA JA SIIL SASS TEEVAD LUMEMAJA",
+  "generatedAt": "2026-12-21T00:30:26.557Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "HIIR MIINA",
+      "type": "mouse",
+      "description": "Väike hall hiir suurte ümarate kõrvadega, kandmas roosat kootud mütsi ja roosat salli. Suured uudishimulikud säravad silmad ja sõbralik naeratus. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "SIIL SASS",
+      "type": "hedgehog",
+      "description": "Väike pruun siil pehmete okastega, kandmas sinist kootud mütsi ja sinist salli. Rõõmsameelne näoilme ja ümar nina. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumine aed",
+      "description": "A snow-covered garden in late afternoon with soft blue winter dusk lighting. Green pine trees with snow on branches in the background, a cozy wooden house visible far behind, deep soft white snow on the ground. Cute cartoon style, bright and inviting.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "HIIR MIINA JA SIIL SASS ON AIAS.",
+      "scene": "Hiir Miina ( wearing pink hat and scarf) and Siil Sass (wearing blue hat and scarf) stand next to each other in the deep white snow of a cozy garden. They are looking at the snow happily. Pine trees covered in snow are behind them under a gentle blue dusk sky. Cartoon style, bright colors.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "ÕUES ON PALJU VALGET LUND.",
+      "scene": "Hiir Miina and Siil Sass scoop up handfuls of soft white snow. Miina laughs as she holds a fresh snowball, while Sass smiles warmly. Beautiful snowy background with pine trees.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "SASS JA MIINA TEEVAD SOOJA LUMEMAJA.",
+      "scene": "Hiir Miina and Siil Sass high-five each other excitedly in the snow, ready to start building their snow lantern house. Snow covers the ground and pine trees background.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "MIINA VEERETAB ESIMESE SUURE LUMEPALLI.",
+      "scene": "Hiir Miina bends down, pushing a large round snowball across the snowy ground with both hands. Siil Sass watches her happily, pointing at the growing snowball.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "SASS LÜKKAB TEISE PALLI SELLE PEALE.",
+      "scene": "Siil Sass lifts a medium-sized snowball and places it carefully on top of the large snowball base that Miina rolled. Miina helps hold the base steady. A snow structure begins to take form.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "NAD TEEVAD LUMEMAJALE VÄIKESE UKSE.",
+      "scene": "Hiir Miina and Siil Sass sit in front of the small snow dome structure, using small sticks to carve out a cute hollow door opening in the front of the snow house.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "MIINA PANEB LUMEMAJJA KOLLASE TULE.",
+      "scene": "Hiir Miina carefully places a warm yellow battery lantern inside the hollow opening of the snow house. Siil Sass kneels beside her watching with wide excited eyes.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "LUMEMAJA SÄRAB ILUSALT PIMEDAS AIAS.",
+      "scene": "The completed snow house glows brightly with a warm cozy yellow light from within, casting a soft glow on the surrounding white snow under the magical winter twilight.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "SASS JA MIINA ON VÄGA RÕÕMSAD.",
+      "scene": "Hiir Miina and Siil Sass stand side by side, hugging each other and admiring their glowing snow house glowing yellow in the twilight garden. Both characters have big joyful smiles.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    }
+  ]
+}
