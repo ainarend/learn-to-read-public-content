@@ -58,7 +58,7 @@
     },
     {
       "pageNumber": 5,
-      "text": "KUSTI HÜPPAB OLLI KÕRVALE.",
+      "text": "KUSTI HÜPPAB OLLI TAHA.",
       "scene": "At the top of the snow hill ready to slide down, Karu Kusti (small brown bear in a green hat and yellow scarf) sits on the red wooden sled right behind Orav Olli (small orange squirrel in a blue hat). Both animals hold onto the sled frame with cheerful, eager expressions. Snowy slope stretching downwards in front of them. Landscape composition, cute cartoon style.",
       "image": "page5.png",
       "location_id": "loc1"
@@ -79,8 +79,8 @@
     },
     {
       "pageNumber": 8,
-      "text": "KELK PEATUB PEHMES LUMES.",
-      "scene": "At the bottom of the hill, the red wooden sled comes to a safe stop in a soft drift of deep white snow. Karu Kusti (small brown bear) and Orav Olli (small orange squirrel) are sitting safely on the sled, covered with a few harmless sprinkles of snow, both beaming with happy smiles. Sunny winter park setting. Landscape composition, cute cartoon style.",
+      "text": "KELK LIUGLEB PEHMES LUMES.",
+      "scene": "The red wooden sled glides gently down the soft white snowy slope. Karu Kusti (small brown bear in a green hat and yellow scarf) sits behind Orav Olli (small orange squirrel in a blue hat), both smiling happily. Snowy pine trees in the background, sunny winter day. Landscape composition, cute cartoon style.",
       "image": "page8.png",
       "location_id": "loc1"
     },
