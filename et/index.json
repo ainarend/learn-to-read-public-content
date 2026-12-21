@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2026-12-30",
+  "latestDate": "2027-01-01",
   "stories": [
+    {
+      "date": "2027-01-01",
+      "title": "PEETER JA LIISA AITAVAD LINDE",
+      "pageCount": 10,
+      "characters": [
+        "PEETER",
+        "LIISA"
+      ]
+    },
     {
       "date": "2026-12-30",
       "title": "MIISU JA RUUDI TEEVAD TÄHTI",
