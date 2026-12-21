@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-28",
+  "language": "et",
+  "title": "KUSTI JA OLLI KELGUSÕIT",
+  "generatedAt": "2026-12-21T00:18:30.309Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "KARU KUSTI",
+      "type": "bear",
+      "description": "Väike tumepruun karu koheva karvaga, kandmas rohelist mütsi ja kollast salli. Armas multifilmistiil, sõbralik ja rõõmsameelne näoilme.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "ORAV OLLI",
+      "type": "squirrel",
+      "description": "Väike oranž orav koheva sabaga, kandmas sinist silmkoelist mütsi. Suured uudishimulikud silmad ja sõbralik naeratus. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumine kelgumägi",
+      "description": "A snowy outdoor hill in a sunny winter park. Crisp white snow covers the ground, with green pine trees dusted in snow in the background under a light blue winter sky. A soft rolling white hill sloping down. Warm gentle sunlight casting soft blue shadows on the snow. Simple clean outdoor background in cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "KARU KUSTI JA ORAV OLLI ON LUMES.",
+      "scene": "At the top of a snowy hill in a winter park, Karu Kusti (a small brown bear with a green hat and yellow scarf) and Orav Olli (a small orange squirrel with a blue knitted hat) stand together in the fluffy white snow. Pine trees covered in snow are visible in the background under a bright winter sky. They are looking out over the snow with happy smiles. Landscape composition, cute cartoon style.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NEIL ON UUS PUNANE KELK.",
+      "scene": "At the top of the snowy hill, Karu Kusti (small brown bear in a green hat and yellow scarf) and Orav Olli (small orange squirrel in a blue knitted hat) stand beside a bright red wooden sled resting on the crisp snow. Olli points at the red sled excitedly while Kusti smiles. Snowy pine trees in the background, bright winter morning. Landscape composition, cute cartoon style.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "KUSTI TÕMBAB KELKU MÄE OTSA.",
+      "scene": "Karu Kusti (small brown bear in a green hat and yellow scarf) walks up the snowy slope, pulling the bright red wooden sled behind him by its rope. Orav Olli (small orange squirrel in a blue hat) walks happily right beside him in the deep snow. Snowy pine trees in the background, bright sunny winter day. Landscape composition, cute cartoon style.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "OLLI ISTUB KELGU PEALE.",
+      "scene": "At the crest of the snowy hill, Orav Olli (small orange squirrel in a blue hat) sits comfortably on the bright red wooden sled, holding onto the sides with a big excited smile. Karu Kusti (small brown bear in a green hat and yellow scarf) stands next to the sled, holding the pull rope. Snowy winter background with pine trees. Landscape composition, cute cartoon style.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "KUSTI HÜPPAB OLLI KÕRVALE.",
+      "scene": "At the top of the snow hill ready to slide down, Karu Kusti (small brown bear in a green hat and yellow scarf) sits on the red wooden sled right behind Orav Olli (small orange squirrel in a blue hat). Both animals hold onto the sled frame with cheerful, eager expressions. Snowy slope stretching downwards in front of them. Landscape composition, cute cartoon style.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "KELK SÕIDAB KIIRESTI ALLA.",
+      "scene": "The red wooden sled slides swiftly down the snowy hill. Karu Kusti (small brown bear) and Orav Olli (small orange squirrel) are riding on the sled together, raising their paws in the air with joyful expressions. Small motion puffs of snow kick up behind the sled. Snowy trees lining the hill background. Landscape composition, cute cartoon style.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "LUMI LENDAB KAHELE POOLE.",
+      "scene": "Dynamic shot of the red wooden sled speeding down the snow-covered hill. White sparkles of powdery snow fly up on both sides of the sled as it glides. Karu Kusti (small brown bear) and Orav Olli (small orange squirrel) laugh with open-mouthed joy as their scarves trail slightly in the wind. Sunny winter day, pine trees background. Landscape composition, cute cartoon style.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "KELK PEATUB PEHMES LUMES.",
+      "scene": "At the bottom of the hill, the red wooden sled comes to a safe stop in a soft drift of deep white snow. Karu Kusti (small brown bear) and Orav Olli (small orange squirrel) are sitting safely on the sled, covered with a few harmless sprinkles of snow, both beaming with happy smiles. Sunny winter park setting. Landscape composition, cute cartoon style.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "KUSTI JA OLLI ON RÕÕMSAD.",
+      "scene": "At the bottom of the snowy hill next to their red wooden sled, Karu Kusti (small brown bear in green hat and yellow scarf) and Orav Olli (small orange squirrel in blue hat) stand in the snow, giving each other a cheerful high-five. They look happy and triumphant under the warm winter sun. Landscape composition, cute cartoon style.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    }
+  ]
+}
