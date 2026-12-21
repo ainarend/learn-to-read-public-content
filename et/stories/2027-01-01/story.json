@@ -43,7 +43,7 @@
     },
     {
       "pageNumber": 2,
-      "text": "ÕUES ON PALJU PEHMET LUMD.",
+      "text": "ÕUES ON PALJU PEHMET LUND.",
       "scene": "Inside the cozy kitchen, looking through the same window. Snow flakes are falling softly outside, covering the garden and trees in pure white snow. Peeter and Liisa point out the window with wide excited eyes. LANDSCAPE orientation.",
       "image": "page2.png",
       "location_id": "loc1"
@@ -51,7 +51,7 @@
     {
       "pageNumber": 3,
       "text": "VÄIKE LIND ISTUB KÜLMAL PUUL.",
-      "scene": "Inside the kitchen, looking through the window at a small cute gray bird perched shivering on a bare tree branch outside in the snow. Peeter and Liisa press their hands gently against the glass, looking concerned and caring for the little bird. LANDSCAPE orientation.",
+      "scene": "Inside the kitchen, looking through the window at a small round great tit (yellow belly, black head with white cheeks, blue-grey wings) perched shivering on a bare tree branch outside in the snow. Peeter (boy in blue sweater, yellow hat) and Liisa (girl in red sweater, white hat) stand right at the window and press their hands gently against the glass, looking concerned and caring for the little bird. The picture fills the whole frame, no band at the bottom, no text or letters. LANDSCAPE orientation.",
       "image": "page3.png",
       "location_id": "loc1"
     },
@@ -86,21 +86,21 @@
     {
       "pageNumber": 8,
       "text": "VÄIKE LIND SÖÖB MAITSEVAID SEEMNEID.",
-      "scene": "In the snowy garden at the oak tree. The cute small bird has landed on the tree branch next to the hung seed treat, happily pecking at the tasty seeds. Peeter and Liisa stand a few feet back in the snow, watching delighted. LANDSCAPE orientation.",
+      "scene": "In the snowy garden at the oak tree. The cute small great tit has landed on the tree branch next to the hung seed treat, happily pecking at the tasty seeds. Peeter and Liisa stand a few feet back in the snow, watching delighted. LANDSCAPE orientation.",
       "image": "page8.png",
       "location_id": "loc2"
     },
     {
       "pageNumber": 9,
       "text": "LIND LAULAB RÕÕMSALT LAULU.",
-      "scene": "In the snowy garden. The small bird perches proudly on the tree branch with its beak open, singing happily. Musical notes float in the air symbolically. Peeter and Liisa look up at the singing bird with big happy smiles. LANDSCAPE orientation.",
+      "scene": "In the snowy garden. The small great tit perches proudly on the tree branch with its beak open, singing happily. Musical notes float in the air symbolically. Peeter and Liisa look up at the singing bird with big happy smiles. LANDSCAPE orientation.",
       "image": "page9.png",
       "location_id": "loc2"
     },
     {
       "pageNumber": 10,
       "text": "PEETER JA LIISA ON RÕÕMSAD.",
-      "scene": "In the snowy garden on a sunny winter day. Peeter and Liisa hug each other happily in their winter coats, smiling warmly at the camera with the cozy house and bird on the tree behind them. Bright cheerful atmosphere. LANDSCAPE orientation.",
+      "scene": "In the snowy garden on a sunny winter day. Peeter and Liisa hug each other happily in their winter coats, smiling warmly at the camera with the cozy house and great tit on the tree behind them. Bright cheerful atmosphere. LANDSCAPE orientation.",
       "image": "page10.png",
       "location_id": "loc2"
     }
