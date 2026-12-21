@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2026-12-29",
+  "latestDate": "2026-12-30",
   "stories": [
+    {
+      "date": "2026-12-30",
+      "title": "MIISU JA RUUDI TEEVAD TÄHTI",
+      "pageCount": 8,
+      "characters": [
+        "KASS MIISU",
+        "KOER RUUDI"
+      ]
+    },
     {
       "date": "2026-12-29",
       "title": "HIIR MIINA JA SIIL SASS TEEVAD LUMEMAJA",

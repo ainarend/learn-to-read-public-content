@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-30",
+  "language": "et",
+  "title": "MIISU JA RUUDI TEEVAD TÄHTI",
+  "generatedAt": "2026-12-21T00:38:33.833Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "KASS MIISU",
+      "type": "cat",
+      "description": "Väike valge kass koheva sabaga, seljas punane villane kampsun, suured sinised silmad ja sõbralik naeratus. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "KOER RUUDI",
+      "type": "dog",
+      "description": "Väike helepruun koer rippuvate kõrvadega, kaelas roheline sall, suured uudishimulikud pruunid silmad ja rõõmus ilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Soe lastetuba",
+      "description": "Cozy children's room with light yellow wallpaper, wooden floor, a round wooden craft table in the center, a single large glass window on the back wall showing a snowy winter evening outside, a cozy floor lamp in the corner. Simple and cheerful atmosphere. Cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "MIISU JA RUUDI ON TOAS.",
+      "scene": "Miisu the white cat in a red sweater and Ruudi the brown dog in a green scarf stand together in the center of a cozy room. Behind them is a round wooden table, light yellow walls, and a large window showing snowy night outside. They both look happy.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NAD TAHAVAD TEHA ILUSAID TÄHTI.",
+      "scene": "Miisu and Ruudi sit at the round wooden table in the yellow room. On the table are simple craft supplies: yellow paper, safety scissors, and glue. Miisu and Ruudi smile at each other, planning their project.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "MIISU TOOB KOLLASE PABERI.",
+      "scene": "Miisu the cat holds a large sheet of bright yellow paper in her paws and places it neatly onto the wooden craft table. Ruudi the dog watches excitedly while leaning on the table in the yellow room.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "RUUDI LÕIKAB PABERIST TÄHE.",
+      "scene": "Ruudi the dog sits at the wooden table, carefully holding child safety scissors and cutting out a bright yellow five-pointed paper star shape from the sheet of yellow paper. Miisu sits beside him, watching attentively.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "MIISU KLEEPIB TÄHELE NÖÖRI.",
+      "scene": "Miisu the cat holds a glue stick and attaches a small loop of red hanging string to the top point of the cut-out yellow paper star on the wooden table. Ruudi stands next to her, clapping his paws happily.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "RUUDI RIPUTAB TÄHE AKNALE.",
+      "scene": "Ruudi the dog stands on his tiptoes near the back wall window, carefully hanging the bright yellow paper star by its red string onto the window frame latch. Miisu stands beside him, guiding his hand.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "TÄHT SÄRAB ILUSASTI AKNAL.",
+      "scene": "The finished yellow paper star hangs neatly in the center of the window glass against the snowy dark evening background. Miisu and Ruudi stand side-by-side looking up at their shiny paper star with proud expressions.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "MIISU JA RUUDI ON RÕÕMSAD.",
+      "scene": "Miisu the cat and Ruudi the dog hold hands in front of the window with the yellow star hanging on it. The cozy room is dimly lit, warm, and festive. Both characters have big happy smiles.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    }
+  ]
+}
