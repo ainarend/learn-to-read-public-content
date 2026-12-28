@@ -1,0 +1,94 @@
+{
+  "date": "2027-01-09",
+  "language": "et",
+  "title": "TOOMAS JA JUSS TEEVAD VÄRVILIST JÄÄD",
+  "generatedAt": "2026-12-28T01:34:41.605Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "ORAV TOOMAS",
+      "type": "squirrel",
+      "description": "Väike oranž orav koheva sabaga, seljas roheline kampsun, suured uudishimulikud silmad ja sõbralik naeratus. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "JÄNES JUSS",
+      "type": "rabbit",
+      "description": "Väike valge jänes pikkade kõrvadega, seljas sinine vest, rõõmus ilme ja pehmed käpad. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Soe köök",
+      "description": "Cozy kitchen with warm wooden walls, light wooden floor, single window on back wall showing a snowy garden outside, simple wooden table in center, warm bright morning lighting. Simple cartoon style with clean details.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Lumine aed",
+      "description": "Snowy backyard with deep clean white snow on ground, small green pine tree standing in center, bright sunny winter sky overhead, warm sunlight. Cartoon winter wonderland atmosphere.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "TOOMAS JA JUSS ON KÖÖGIS.",
+      "scene": "Orav Toomas, an orange squirrel wearing a green sweater, and Jänes Juss, a white rabbit wearing a blue vest, stand side-by-side in a cozy warm kitchen with wooden walls. A single window shows white snow outside. On a wooden table in front of them are small plastic cups and bottles of bright water paint. Both characters are smiling brightly.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NAD TEEVAD VÄRVILIST JÄÄD.",
+      "scene": "In the cozy kitchen, Orav Toomas and Jänes Juss lean over the wooden table. Toomas holds a small bottle of yellow paint and Juss holds a bottle of blue paint. Cups of colorful red, yellow, and blue water sit on the wooden table. The characters look excited with cheerful open-mouthed smiles.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "TOOMAS VALAB VETT TOPSIDESSE.",
+      "scene": "In the cozy kitchen, Orav Toomas carefully holds a small pitcher and pours bright yellow water into small clear plastic cups lined up on the wooden table. Jänes Juss stands beside him watching intently with a happy smile.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "JUSS PANEB PAELAD VETTE.",
+      "scene": "In the cozy kitchen at the wooden table, Jänes Juss dips loops of red string into each cup of brightly colored water (red, yellow, blue) so that the string loops hang over the cup edges. Orav Toomas points at the cups happily.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "NAD VIIVAD TOPSID KÜLMA KÄTTE.",
+      "scene": "In the snowy backyard with deep white snow, Orav Toomas and Jänes Juss carry a wooden tray holding the cups of colorful water into the snowy yard. They carefully place the tray on a soft mound of white snow next to a small pine tree.",
+      "image": "page5.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 6,
+      "text": "VESI MUUTUB HELEDAKS JÄÄKS.",
+      "scene": "In the snowy backyard, Orav Toomas and Jänes Juss crouch down in the snow, looking with wonder at the cups. The water inside the cups has frozen into shiny, solid colored ice blocks with string loops frozen inside. Sunlight makes the colorful ice sparkle.",
+      "image": "page6.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 7,
+      "text": "NAD RIPUTAVAD JÄÄ PUU KÜLGE.",
+      "scene": "In the snowy backyard, Orav Toomas reaches up to hang a bright red frozen ice ornament by its string onto a branch of the small green pine tree. Jänes Juss stands next to him, holding a blue ice ornament up toward another branch.",
+      "image": "page7.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 8,
+      "text": "KAUNIS JÄÄ SÄRAB PÄIKESE KÄES.",
+      "scene": "In the sunny snowy backyard, the small green pine tree is now decorated with beautiful colorful ice ornaments (red, yellow, blue) glowing brightly in the sunshine. Orav Toomas and Jänes Juss stand together in front of the tree, clapping their hands with big happy smiles.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    }
+  ]
+}
