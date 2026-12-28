@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2027-01-09",
+  "latestDate": "2027-01-10",
   "stories": [
+    {
+      "date": "2027-01-10",
+      "title": "REBANE RIHO JA SIIL SIMO TEEVAD SOOJA TEED",
+      "pageCount": 8,
+      "characters": [
+        "REBANE RIHO",
+        "SIIL SIMO"
+      ]
+    },
     {
       "date": "2027-01-09",
       "title": "TOOMAS JA JUSS TEEVAD VÄRVILIST JÄÄD",

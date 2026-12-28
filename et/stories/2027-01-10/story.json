@@ -1,0 +1,88 @@
+{
+  "date": "2027-01-10",
+  "language": "et",
+  "title": "REBANE RIHO JA SIIL SIMO TEEVAD SOOJA TEED",
+  "generatedAt": "2026-12-28T01:42:34.280Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "REBANE RIHO",
+      "type": "fox",
+      "description": "Väike oranž rebane pehme koheva sabaga, kandmas rohelist kootud kampsunit, suured uudishimulikud silmad ja sõbralik naeratus. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "SIIL SIMO",
+      "type": "hedgehog",
+      "description": "Väike pruun siil pehmete okastega, kandmas kollast kootud salli, armas ümar nina ja rõõmus näoilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Mõnus puitmaja tuba",
+      "description": "Cozy rustic cabin room with light wood paneled walls, warm wooden floor, single small window on the back wall showing falling snow outside, sturdy round wooden table in the center, simple wooden chairs, warm lamp light overhead. Peaceful winter atmosphere. Cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "REBANE RIHO JA SIIL SIMO TULEVAD TUPPA.",
+      "scene": "Rebane Riho, a cute orange fox wearing a green knitted sweater, and Siil Simo, a small brown hedgehog wearing a yellow scarf, enter a cozy cabin room from a doorway. Soft snow is falling outside the window in the background. The friends look warm and happy to be indoors. Cute cartoon style, landscape orientation.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "TUBA ON SOE JA HUBANE.",
+      "scene": "Rebane Riho and Siil Simo stand happily in the middle of the cozy room. The room features light wood paneled walls, a round wooden table, and warm overhead lighting. Outside the back window, snowy trees are visible. Both characters smile brightly. Cute cartoon style, landscape orientation.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "SIMO PANEB POTTI PUNASED MARJAD.",
+      "scene": "Siil Simo stands on a low stool by the round wooden table, dropping bright red berries from a small bowl into a ceramic teapot on the table. Rebane Riho stands next to him, watching with interest and a gentle smile. Same wooden room setting. Cute cartoon style, landscape orientation.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "RIHO VALAB POTTI KUUMA VEE.",
+      "scene": "Rebane Riho carefully holds a small jug and pours steaming warm water into the ceramic teapot on the wooden table. Siil Simo watches excitedly beside him. Light steam rises from the teapot. Same wooden room with sunny lamp light and snowy window. Cute cartoon style, landscape orientation.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "SIMO SEGAB TEED SUURE LUSIKAGA.",
+      "scene": "Siil Simo holds a wooden spoon and gently stirs the berry tea inside the ceramic teapot on the table. Cozy steam swirls from the pot. Rebane Riho claps his hands cheerfully. Room interior remains completely consistent. Cute cartoon style, landscape orientation.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "RIHO LISAB TASSI MAGUSAT METT.",
+      "scene": "Rebane Riho uses a wooden honey dipper to drizzle golden honey into two ceramic cups placed on the table next to the teapot. Siil Simo looks on happily with wide curious eyes. Warm lighting in the wooden cabin room. Cute cartoon style, landscape orientation.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "SÕBRAD JOOVAD KOOS SOOJA TEED.",
+      "scene": "Rebane Riho and Siil Simo sit on wooden chairs at the table, holding their filled tea cups with both paws and sipping warm tea happily. Cozy steam rises from the cups. Beautiful, peaceful winter indoor atmosphere. Cute cartoon style, landscape orientation.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "RIHO JA SIMO ON RÕÕMSAD.",
+      "scene": "Rebane Riho and Siil Simo sit at the wooden table with empty tea cups, smiling warmly at each other with joyful expressions. The cozy wooden room is illuminated by warm golden light while gentle snow falls outside the window. Cute cartoon style, landscape orientation.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    }
+  ]
+}
