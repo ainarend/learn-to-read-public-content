@@ -15,7 +15,7 @@
       "id": "char2",
       "name": "LIISA",
       "type": "human",
-      "description": "Väike 6-aastane tüdruk kollase mütsi, rohelise talvejope ja heledate pükstega. Kaks blondi patsi, rõõmsad sinised silmad ja uudishimulik ilme. Armas multifilmistiil.",
+      "description": "Väike 6-aastane tüdruk kollase mütsi, rohelise talvejope, kollaste pükste ja kollaste saabastega. Kaks blondi patsi, rõõmsad sinised silmad ja uudishimulik ilme. Armas multifilmistiil.",
       "image": "char2.png"
     }
   ],
@@ -65,7 +65,7 @@
     {
       "pageNumber": 5,
       "text": "LAPSED VIIVAD KÄBI AEDA PUU OTSA.",
-      "scene": "Peeter and Liisa step outside into the snowy backyard garden. Peeter holds the seed-covered pinecone feeder carefully in his gloved hands. Snow covers the ground in a thick white blanket, and fresh snowflakes fall gently. The large bare oak tree stands ahead of them. Cute cartoon style, landscape framing.",
+      "scene": "In the snowy backyard garden, Peeter (5-year-old boy, brown short hair, blue knitted pompom hat, red winter jacket, dark blue trousers, dark blue gloves, dark boots) and Liisa (6-year-old girl, two blonde braids, yellow knitted hat, green winter jacket, yellow trousers, yellow boots) walk through deep snow towards the large bare oak tree. Peeter carefully holds the seed-covered pinecone with a red string loop on top in his gloved hands. The wooden house stands in the background. No door, no door frame standing in the garden. Fresh snowflakes fall gently. Bare winter tree with no leaves. Cute cartoon style, landscape framing. The picture fills the whole frame, no band at the bottom.",
       "image": "page5.png",
       "location_id": "loc2"
     },
@@ -86,14 +86,14 @@
     {
       "pageNumber": 8,
       "text": "LIND SÖÖB MAITSVAID SEEMNEID.",
-      "scene": "Close-up of the tiny bird perched on the oak branch, happily pecking at the seeds on the hung pinecone feeder. Soft snowflakes fall around the branch. Peeter and Liisa are seen nearby in the snowy yard, pointing happily at the eating bird. Cute cartoon style, landscape framing.",
+      "scene": "Close-up of a tiny red-breasted bullfinch perched on a bare, leafless snowy oak branch, pecking at the seeds of the pinecone feeder hanging from the branch. Winter: no green leaves anywhere on the tree, only bare brown branches with snow. Soft snowflakes fall. Peeter (5-year-old boy, brown short hair, blue knitted pompom hat, red winter jacket, dark blue trousers, dark blue gloves, dark boots) and Liisa (6-year-old girl, two blonde braids, yellow knitted hat, green winter jacket, yellow trousers, yellow boots) stand nearby in the snowy yard, pointing happily at the bird. Cute cartoon style, landscape framing. The picture fills the whole frame, no band at the bottom.",
       "image": "page8.png",
       "location_id": "loc2"
     },
     {
       "pageNumber": 9,
       "text": "PEETER JA LIISA ON RÕÕMSAD.",
-      "scene": "Peeter and Liisa stand together in the snowy garden, holding hands and smiling broadly at the camera with joyful faces. Behind them on the tree branch, two cute little winter birds eat peacefully from the pinecone feeder. Soft falling snow, cozy winter scene. Cute cartoon style, landscape framing.",
+      "scene": "Peeter (5-year-old boy, brown short hair, blue knitted pompom hat, red winter jacket, dark blue trousers, dark blue gloves, dark boots) and Liisa (6-year-old girl, two blonde braids, yellow knitted hat, green winter jacket, yellow trousers, yellow boots) stand together in the snowy garden, holding hands and smiling at the viewer. Behind them, two small red-breasted bullfinches eat from the pinecone feeder hanging on a bare, leafless branch of the big oak tree. Winter: no green leaves anywhere. Soft falling snow, cozy winter scene. Cute cartoon style, landscape framing. The picture fills the whole frame, no band at the bottom.",
       "image": "page9.png",
       "location_id": "loc2"
     }
