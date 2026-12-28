@@ -1,0 +1,94 @@
+{
+  "date": "2027-01-04",
+  "language": "et",
+  "title": "TIIU JA MATI KELGUTAVAD MÄEL",
+  "generatedAt": "2026-12-28T00:41:26.370Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "TIIU",
+      "type": "human",
+      "description": "Väike 6-aastane tüdruk, seljas helepunane talvejope, peas kollane tuttmüts, käes rohelised kindad ja jalas pruunid talvesaapad. Rõõmsad sinised silmad ja laia naeratusega armas nägu. Lasteraamatu multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "MATI",
+      "type": "human",
+      "description": "Väike 6-aastane poiss, seljas helesinine talvejope, peas roheline müts, käes oranžid kindad ja jalas pruunid talvesaapad. Uudishimulikud tumedad silmad ja lõbus naeratus. Lasteraamatu multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumine mägi",
+      "description": "A snowy hill covered in smooth white snow under a bright blue sky with a soft winter sun. Background features green pine trees covered in fluffy snow. Sunny and clear winter outdoor atmosphere. Bright cheerfully colored cartoon style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Kodu terrass",
+      "description": "A cozy wooden porch attached to a small wooden house with a brightly lit window. A simple wooden bench stands on the porch, surrounded by clean white snow on the ground. Sunny and warm atmosphere. Cartoon style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "ÕUES ON PALJU VALGET LUND.",
+      "scene": "Tiiu in her red jacket and yellow hat, and Mati in his blue jacket and green hat, stand together outside on a sunny snow-covered ground. Bright white snow covers the landscape with green snowy pine trees in the background under a blue sky. Tiiu and Mati smile happily while looking at the snow. Clean simple layout.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "TIIU JA MATI VÕTAVAD KELGU.",
+      "scene": "Tiiu and Mati stand on the snowy ground near a wooden fence. Tiiu holds the yellow rope of a bright wooden sled with red runners. Mati stands beside her, gesturing enthusiastically towards the sled. Both kids are smiling happily.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "NAD VEEVAD KELGU MÄE OTSA.",
+      "scene": "Tiiu and Mati walk up a gentle snowy hill, pulling the red wooden sled behind them using the yellow rope. Tiiu pulls in front, and Mati walks alongside, helping to push the sled from the side. They look determined and joyful. Pine trees covered in snow stand in the background.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "LAPSED ISTUVAD KOOS SUURELE KELGULE.",
+      "scene": "Tiiu and Mati sit together on the wooden sled at the top of the snowy hill. Tiiu sits at the front holding the steering rope, and Mati sits right behind her, holding onto her jacket. Both look excited with big smiles, ready to slide down.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "KELK SÕIDAB KIIRESTI MÄEST ALLA.",
+      "scene": "The wooden sled speeds down the snowy slope, leaving smooth tracks in the white snow. Tiiu and Mati sit together on the sled, their colorful hats tilting slightly back in the wind. A light spray of snow lifts from the edges of the sled as it glides down smoothly.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "TIIU JA MATI NAERAVAD RÕÕMSALT.",
+      "scene": "A close-up view of Tiiu and Mati on the moving sled sliding down the hill. Both children have mouth open wide laughing and raising their mitten-covered hands in excitement and delight. Snow dusting in the background under bright sunshine.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "KELK JÕUAB PEHMESTI MÄE ALLA.",
+      "scene": "The wooden sled comes to a gentle stop at the bottom of the snowy hill in soft white snow drifts. Tiiu and Mati are still sitting on the sled, high-fiving each other happily with their bright mittens. Snowy pine trees stand in the background.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "LAPSED JOOVAD KOOS SOOJA TEED.",
+      "scene": "Tiiu and Mati sit side by side on a wooden bench on the cozy porch of their home. Each child holds a small blue steaming mug of hot tea in both hands. They wear their warm winter jackets and hats, smiling contentedly at each other with warm light glowing from the house window behind them.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    }
+  ]
+}

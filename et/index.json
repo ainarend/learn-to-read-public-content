@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2027-01-01",
+  "latestDate": "2027-01-04",
   "stories": [
+    {
+      "date": "2027-01-04",
+      "title": "TIIU JA MATI KELGUTAVAD MÄEL",
+      "pageCount": 8,
+      "characters": [
+        "TIIU",
+        "MATI"
+      ]
+    },
     {
       "date": "2027-01-01",
       "title": "PEETER JA LIISA AITAVAD LINDE",
