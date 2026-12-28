@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2027-01-04",
+  "latestDate": "2027-01-05",
   "stories": [
+    {
+      "date": "2027-01-05",
+      "title": "OLLI JA JUTTA EHITAVAD LUMELATERNA",
+      "pageCount": 9,
+      "characters": [
+        "ORAV OLLI",
+        "JÄNES JUTTA"
+      ]
+    },
     {
       "date": "2027-01-04",
       "title": "TIIU JA MATI KELGUTAVAD MÄEL",

@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-05",
+  "language": "et",
+  "title": "OLLI JA JUTTA EHITAVAD LUMELATERNA",
+  "generatedAt": "2026-12-28T00:50:13.707Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "ORAV OLLI",
+      "type": "squirrel",
+      "description": "Väike oranž orav koheva saba ja kõrvatuttidega, kandmas sinist villast mütsi ja kollast salli. Rõõmus ja uudishimulik näoilme, suured säravad silmad. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "JÄNES JUTTA",
+      "type": "rabbit",
+      "description": "Väike valge jänes pikkade kõrvade ja pehme karvaga, kandmas punast kootud kampsunit ja rohelisi kindaid. Sõbralik ja naeratav näoilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumine aed",
+      "description": "A snowy outdoor garden at twilight with soft powdery white snow on the ground. In the background, a small wooden cozy cottage with glowing warm windows and snowy pine trees. Clear twilight sky with a few faint early stars. A small wooden bench dusted with snow on the right side. Cozy winter twilight atmosphere, pastel winter colors, children's book cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "ORAV OLLI JA JÄNES JUTTA ON AIAS.",
+      "scene": "Orav Olli (orange squirrel with a blue woolen hat and yellow scarf) and Jänes Jutta (white rabbit with a red sweater and green mittens) stand together in the middle of a snowy garden at twilight. They are smiling and looking at the fresh white snow all around them. Cozy wooden cottage with lit windows in the background, snowy pine trees. Peaceful winter mood.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "MAAS ON SUUR PEHME LUMI.",
+      "scene": "Orav Olli and Jänes Jutta are kneeling on the soft white snow in the snowy garden. Olli gently touches the fresh snow with his gloved paws, smiling happily. Jutta holds a small handful of fluffy white snow, looking at Olli with joy. Cottage with glowing windows and snowy trees in the background.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "OLLI VEERETAB SUURT LUMEPALLI.",
+      "scene": "Orav Olli (wearing his blue hat and yellow scarf) is leaning forward, rolling a growing snowball along the white snowy ground. Jänes Jutta stands nearby watching enthusiastically. Snowy garden setting with cottage in background, consistent winter twilight colors.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "JUTTA VEERETAB VEEL ÜHE PALLI.",
+      "scene": "Jänes Jutta (wearing red sweater and green mittens) is actively rolling another medium-sized snowball on the ground next to a small pile of snowballs. Orav Olli is standing next to the first large snowball, waving happily. Snowy garden setting.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "NAD EHITAVAD ILUSA LUMELATERNA.",
+      "scene": "Orav Olli and Jänes Jutta are building a dome-shaped snow lantern together. They carefully stack several round snowballs into a hollow tower structure on the snowy ground. Both look focused and proud. Cottage and snowy trees in background.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "OLLI PANEB KÜÜNLA LATERNA SISSE.",
+      "scene": "Orav Olli carefully places a small glowing warm candle inside the opening of the snowball lantern structure. Jänes Jutta watches closely with excitement, kneeling beside the snow lantern. Twilight winter garden scene.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "KÜÜNAL SÄRAB SOOJALT LUMEL.",
+      "scene": "Close-medium view of the finished snow lantern made of stacked snowballs, glowing with a bright warm yellow light from inside. The light casts a cozy warm glow on the white snow around it. Orav Olli and Jänes Jutta stand right beside it, watching the warm glow with delight.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "NAD VAATAVAD ILUSAT VALGUST.",
+      "scene": "Orav Olli and Jänes Jutta sit side-by-side on the snow next to their brightly glowing snow lantern. They are admiring the beautiful warm yellow light of the lantern under the twilight sky. Behind them is the cozy wooden cottage with glowing windows.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "OLLI JA JUTTA ON VÄGA ÕNNELIKUD.",
+      "scene": "Orav Olli and Jänes Jutta hug each other happily next to the glowing snow lantern in the magical winter twilight. Both have joyful, beaming expressions. Soft glowing light from the lantern and cottage windows. Peaceful, happy winter ending.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    }
+  ]
+}
