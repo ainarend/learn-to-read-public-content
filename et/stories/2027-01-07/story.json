@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-07",
+  "language": "et",
+  "title": "PEETER JA LIISA TOIDAVAD LINDE",
+  "generatedAt": "2026-12-28T01:13:17.543Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "PEETER",
+      "type": "human",
+      "description": "Väike 5-aastane poiss sinise kootud mütsi, punase talvejope ja tumesiniste pükstega. Pruunid lühikesed juuksed, suured pruunid silmad ja sõbralik naeratus. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "LIISA",
+      "type": "human",
+      "description": "Väike 6-aastane tüdruk kollase mütsi, rohelise talvejope ja heledate pükstega. Kaks blondi patsi, rõõmsad sinised silmad ja uudishimulik ilme. Armas multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Õdus köök",
+      "description": "Cozy home kitchen with light yellow walls, wooden floor, and a single wooden dining table in the center. A square window on the back wall shows falling snow outside. On the table sits a wooden bowl with pinecones, seeds, and string. Warm lighting fills the room. Simple cartoon style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Lumine aed",
+      "description": "Snowy backyard garden with deep white snow on the ground. A single large bare oak tree stands in the center of the yard with sturdy low branches. Soft snow falling from a bright winter sky. In the background, the cozy wooden house is visible. Cartoon style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "PEETER JA LIISA VAATAVAD VÄLJA.",
+      "scene": "Peeter (wearing a red jacket and blue hat) and Liisa (wearing a green jacket and yellow hat) are standing side by side in the cozy kitchen, looking out the square back window. Outside the window, white snowflakes are falling gently. The room has yellow walls and a wooden floor. Cute cartoon style, landscape framing.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "AKNA TAGA SAJAB PEHMET LUND.",
+      "scene": "Close view of the square window from inside the warm kitchen. Soft white snowflakes flutter outside against the winter landscape. Peeter and Liisa look through the window pane with smiling, amazed expressions. The kitchen interior has warm lighting and yellow walls. Cartoon style, landscape framing.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "LAPSED TEEVAD LINDUDELE SÖÖKI.",
+      "scene": "Peeter and Liisa are standing at the central wooden table in the kitchen. On the table is a bowl filled with birdseeds, several large pinecones, and pieces of twine. Peeter holds a pinecone happily while Liisa reaches for the seeds. Yellow walls and wooden floor around them. Cute cartoon style, landscape framing.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "NAD PANEVAD KÄBI KÜLGE SEEMNEID.",
+      "scene": "Detail view at the wooden kitchen table. Peeter and Liisa carefully press seeds onto a pinecone covered in seed butter. A piece of red string is tied to the top of the pinecone. Both children smile proudly at their craft project. Yellow kitchen walls in the background. Cartoon style, landscape framing.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "LAPSED VIIVAD KÄBI AEDA PUU OTSA.",
+      "scene": "Peeter and Liisa step outside into the snowy backyard garden. Peeter holds the seed-covered pinecone feeder carefully in his gloved hands. Snow covers the ground in a thick white blanket, and fresh snowflakes fall gently. The large bare oak tree stands ahead of them. Cute cartoon style, landscape framing.",
+      "image": "page5.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 6,
+      "text": "PEETER RIPUTAB KÄBI OKSA KÜLGE.",
+      "scene": "In the snowy garden, Peeter reaches up to hang the pinecone feeder on a low branch of the large bare oak tree. Liisa stands next to him, watching happily and holding her hands together excitedly. Deep snow surrounds their boots. Bright winter morning light. Cute cartoon style, landscape framing.",
+      "image": "page6.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 7,
+      "text": "VÄIKE LIND LENDAB OKSA PEALE.",
+      "scene": "A small cute red-breasted winter bird (bullfinch) flies softly down through the air towards the pinecone feeder hanging from the bare tree branch. Peeter and Liisa stand a few steps back in the deep snow, watching quietly with wide joyful eyes. Snowy garden background. Cute cartoon style, landscape framing.",
+      "image": "page7.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 8,
+      "text": "LIND SÖÖB MAITSVAID SEEMNEID.",
+      "scene": "Close-up of the tiny bird perched on the oak branch, happily pecking at the seeds on the hung pinecone feeder. Soft snowflakes fall around the branch. Peeter and Liisa are seen nearby in the snowy yard, pointing happily at the eating bird. Cute cartoon style, landscape framing.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 9,
+      "text": "PEETER JA LIISA ON RÕÕMSAD.",
+      "scene": "Peeter and Liisa stand together in the snowy garden, holding hands and smiling broadly at the camera with joyful faces. Behind them on the tree branch, two cute little winter birds eat peacefully from the pinecone feeder. Soft falling snow, cozy winter scene. Cute cartoon style, landscape framing.",
+      "image": "page9.png",
+      "location_id": "loc2"
+    }
+  ]
+}
