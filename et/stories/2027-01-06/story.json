@@ -1,0 +1,95 @@
+{
+  "date": "2027-01-06",
+  "language": "et",
+  "title": "KISU JA RUFI EHITAVAD SOOJA ONNI",
+  "generatedAt": "2026-12-28T01:02:45.940Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "KASS KISU",
+      "type": "cat",
+      "description": "Väike valge kass roheliste silmade ja triibulise sabaga, kandmas rohelist kampsunit. Sõbralik ja rõõmsameelne näoilme. Armas multifilmistiil.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "KOER RUFI",
+      "type": "dog",
+      "description": "Väike pruun koer lottis kõrvade ja musta nööpninaga, kandmas kollast kampsunit. Armas ja uudishimulik multifilmistiil.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Õdus elutuba",
+      "description": "Cozy children's living room with light blue walls, light wooden floor, a large soft blue sofa against the left wall, a small wooden coffee table in the center, and a large single window on the back wall showing soft white falling snow outside. Warm lamp light, simple and clean cartoon style.",
+      "image": "loc1.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "ÕUES SADAB PEHMET LUND.",
+      "scene": "Kass Kisu (white cat in green sweater) and Koer Rufi (brown dog in yellow sweater) stand next to each other by the large window, looking outside at gentle falling snow. Light blue walls, light wooden floor, cozy room atmosphere.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "KISU JA RUFI ON TOAS.",
+      "scene": "Kass Kisu and Koer Rufi turn around to face the middle of the room, standing together happily on the light wooden floor. Blue sofa on left wall, wooden coffee table in center, window with snowfall on back wall.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "NEIL ON HEA MÕTE.",
+      "scene": "Kass Kisu points excitedly towards the blue sofa, while Koer Rufi claps his paws with joy. Both have excited happy expressions. Light blue walls, wooden floor, blue sofa, coffee table.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "SÕBRAD TEEVAD SOOJA ONNI.",
+      "scene": "Kass Kisu and Koer Rufi look at the space around the blue sofa and wooden coffee table, planning their play fort. Bright, cheerful room with blue sofa, wooden table, light wooden floor.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "RUFI TOOB SUURE TEKI.",
+      "scene": "Koer Rufi carries a large folded red blanket in his arms, walking towards the blue sofa with a proud, happy smile. Kass Kisu watches eagerly. Light blue walls, window with snow in background.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "KISU PANEB TEKI DIIVANILE.",
+      "scene": "Kass Kisu and Koer Rufi work together to drape the large red blanket over the blue sofa and the wooden coffee table to make a cave-like blanket fort. Light blue walls, wooden floor.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "SÕBRAD PANEVAD PEHMAD PADJAD SISSE.",
+      "scene": "Koer Rufi and Kass Kisu kneel near the open front of the red blanket fort, pushing soft yellow and blue pillows inside the cozy entrance. Light blue walls, window with snow in background.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "SOE ONN ON VALMIS.",
+      "scene": "The finished red blanket fort stands proudly over the sofa and table. Kass Kisu and Koer Rufi sit side-by-side right outside the fort entrance, smiling happily and hugging their knees. Light blue walls, snow visible outside.",
+      "image": "page8.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 9,
+      "text": "KISU JA RUFI LOEVAD RAAMATUT.",
+      "scene": "Kass Kisu and Koer Rufi are sitting cozy inside the red blanket fort surrounded by soft pillows. Kass Kisu holds open a colorful picture book, and Koer Rufi points at a page, both smiling softly in the warm interior light.",
+      "image": "page9.png",
+      "location_id": "loc1"
+    }
+  ]
+}

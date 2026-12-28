@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2027-01-05",
+  "latestDate": "2027-01-06",
   "stories": [
+    {
+      "date": "2027-01-06",
+      "title": "KISU JA RUFI EHITAVAD SOOJA ONNI",
+      "pageCount": 9,
+      "characters": [
+        "KASS KISU",
+        "KOER RUFI"
+      ]
+    },
     {
       "date": "2027-01-05",
       "title": "OLLI JA JUTTA EHITAVAD LUMELATERNA",
