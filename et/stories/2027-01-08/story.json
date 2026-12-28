@@ -64,22 +64,22 @@
     },
     {
       "pageNumber": 5,
-      "text": "KALLE ISTUB MIIA TAHA.",
-      "scene": "Karu Kalle sits on the red wooden sled right behind Hiir Miia at the top of the slope. He holds the rope safely, and both characters look excited to ride down.",
+      "text": "KALLE LÜKKAB KELKU.",
+      "scene": "Hiir Miia sits on the red wooden sled at the top of the slope. Karu Kalle stands behind the sled and pushes it with both paws. Both look excited.",
       "image": "page5.png",
       "location_id": "loc1"
     },
     {
       "pageNumber": 6,
       "text": "NAD SÕIDAVAD MÄEST ALLA.",
-      "scene": "Hiir Miia and Karu Kalle are gliding down the smooth snowy hill together on the bright red wooden sled. Snow sprays lightly behind the sled. Both characters laugh joyfully with wind blowing gently.",
+      "scene": "Hiir Miia rides the bright red wooden sled down the snowy hill while Karu Kalle runs behind it and pushes. Snow sprays lightly behind the sled. Both laugh joyfully.",
       "image": "page6.png",
       "location_id": "loc1"
     },
     {
       "pageNumber": 7,
       "text": "KELK SÕIDAB VÄGA KIIRESTI.",
-      "scene": "The bright red sled speeds down the lower middle part of the snowy hill. Hiir Miia has her arms raised up cheering, and Karu Kalle smiles broadly while steering the sled.",
+      "scene": "The bright red sled speeds down the snowy hill. Hiir Miia sits on the sled with her arms raised up cheering, and Karu Kalle runs behind it, smiling broadly.",
       "image": "page7.png",
       "location_id": "loc1"
     },
