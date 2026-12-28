@@ -1,7 +1,16 @@
 {
   "language": "et",
-  "latestDate": "2027-01-07",
+  "latestDate": "2027-01-08",
   "stories": [
+    {
+      "date": "2027-01-08",
+      "title": "MIIA JA KALLE SÕIDAVAD KELGUGA",
+      "pageCount": 10,
+      "characters": [
+        "HIIR MIIA",
+        "KARU KALLE"
+      ]
+    },
     {
       "date": "2027-01-07",
       "title": "PEETER JA LIISA TOIDAVAD LINDE",

@@ -1,0 +1,108 @@
+{
+  "date": "2027-01-08",
+  "language": "et",
+  "title": "MIIA JA KALLE SÕIDAVAD KELGUGA",
+  "generatedAt": "2026-12-28T01:26:18.603Z",
+  "characters": [
+    {
+      "id": "char1",
+      "name": "HIIR MIIA",
+      "type": "mouse",
+      "description": "Väike hall hiir suurte ümarate kõrvadega, seljas roosa talvejope ja peas kootud punane müts. Armas multifilmistiil, sõbralik ja rõõmus ilme.",
+      "image": "char1.png"
+    },
+    {
+      "id": "char2",
+      "name": "KARU KALLE",
+      "type": "bear",
+      "description": "Suur pehme pruun karu, seljas kollane kootud kampsun ja sinine talvemüts. Armas multifilmistiil, lahke ja naeratav ilme.",
+      "image": "char2.png"
+    }
+  ],
+  "locations": [
+    {
+      "id": "loc1",
+      "name": "Lumine kelgumägi",
+      "description": "A scenic snowy hill slope surrounded by snow-covered pine trees, under a bright crisp winter sky. The hill is covered in smooth white snow. Warm winter sunlight glows on the snow. Simple cartoon style.",
+      "image": "loc1.png"
+    },
+    {
+      "id": "loc2",
+      "name": "Mäe alune lumine aas",
+      "description": "The bottom of the snowy hill opening up to a flat snowy meadow with snow-covered pine trees in the background. Fresh fluffy snow covers the ground under a sunny winter sky. Simple cartoon style.",
+      "image": "loc2.png"
+    }
+  ],
+  "pages": [
+    {
+      "pageNumber": 1,
+      "text": "HIIR MIIA JA KARU KALLE NÄEVAD MÄGE.",
+      "scene": "Hiir Miia in her pink jacket and red hat stands next to Karu Kalle in his yellow sweater and blue hat at the top of a smooth snowy hill. They are both looking down the snowy slope with curious and excited expressions. The sky is bright blue and sunny, surrounded by snow-draped pine trees.",
+      "image": "page1.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 2,
+      "text": "NAD TAHAVAD SÕITA KELGUGA.",
+      "scene": "Hiir Miia and Karu Kalle stand on top of the snowy hill, pointing excitedly down the slope together. Both look very happy and ready for fun. Sunny winter background with snow-covered pine trees.",
+      "image": "page2.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 3,
+      "text": "KALLE TOOB PUNASE KELGU.",
+      "scene": "Karu Kalle pulls a bright red wooden sled by its rope towards Hiir Miia at the top of the snowy hill. Hiir Miia jumps up happily in excitement, clapping her hands. The sun sparkles on the clean white snow.",
+      "image": "page3.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 4,
+      "text": "MIIA ISTUB KELGU PEALE.",
+      "scene": "Hiir Miia sits happily at the front of the bright red wooden sled resting on top of the snowy hill. She holds onto the sled frame with a big smile. Karu Kalle stands beside the sled ready to climb on.",
+      "image": "page4.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 5,
+      "text": "KALLE ISTUB MIIA TAHA.",
+      "scene": "Karu Kalle sits on the red wooden sled right behind Hiir Miia at the top of the slope. He holds the rope safely, and both characters look excited to ride down.",
+      "image": "page5.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 6,
+      "text": "NAD SÕIDAVAD MÄEST ALLA.",
+      "scene": "Hiir Miia and Karu Kalle are gliding down the smooth snowy hill together on the bright red wooden sled. Snow sprays lightly behind the sled. Both characters laugh joyfully with wind blowing gently.",
+      "image": "page6.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 7,
+      "text": "KELK SÕIDAB VÄGA KIIRESTI.",
+      "scene": "The bright red sled speeds down the lower middle part of the snowy hill. Hiir Miia has her arms raised up cheering, and Karu Kalle smiles broadly while steering the sled.",
+      "image": "page7.png",
+      "location_id": "loc1"
+    },
+    {
+      "pageNumber": 8,
+      "text": "NAD JÕUAVAD MÄE ALLA.",
+      "scene": "The red sled glides softly to a stop at the bottom of the snowy hill on the flat meadow. Hiir Miia and Karu Kalle sit safely on the sled, turning to look back up the hill.",
+      "image": "page8.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 9,
+      "text": "MIIA JA KALLE NAERAVAD RÕÕMSALT.",
+      "scene": "Hiir Miia and Karu Kalle get off the red wooden sled on the flat snowy meadow, high-fiving each other and laughing cheerfully. Sunny winter scenery with snow-laden trees.",
+      "image": "page9.png",
+      "location_id": "loc2"
+    },
+    {
+      "pageNumber": 10,
+      "text": "SÕIT OLI VÄGA LÕBUS.",
+      "scene": "Hiir Miia sits happily on Karu Kalle's shoulder, and Karu Kalle holds the red sled rope. They both wave towards the viewer with huge warm smiles. Warm sunny winter landscape background.",
+      "image": "page10.png",
+      "location_id": "loc2"
+    }
+  ]
+}
